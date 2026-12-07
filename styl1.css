@@ -27,7 +27,12 @@
 /* BODY */
 /* ============================= */
 
+* {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
     background: var(--bg);
     color: var(--text);
 
@@ -83,8 +88,6 @@ html {
 
     border-radius: 17px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.4);
-
-    box-sizing: border-box;
 }
 
 /* LOGO */
@@ -224,13 +227,16 @@ html {
     font-size: 20px;
 }
 
-/* MOBILE NAVBAR */
+/* ============================= */
+/* RESPONSIVE NAVBAR */
+/* ============================= */
 
 @media (max-width: 700px) {
 
     .navbar {
         min-height: 70px;
         padding: 8px 12px;
+        gap: 8px;
     }
 
     .logo img {
@@ -284,7 +290,7 @@ html {
 
     width: 90%;
     padding: 14px 20px;
-    margin: 8px 12px;
+    margin: 8px auto;
 
     background: linear-gradient(
         135deg,
@@ -346,21 +352,22 @@ h2 {
 }
 
 /* ============================= */
-/* BOXES */
+/* RESPONSIVE BOXES */
 /* ============================= */
 
 .box1 {
-    text-align: center;
-    padding-top: auto;
-    margin: auto;
+    width: 90%;
+    max-width: 1050px;
+    min-height: 450px;
 
-    border: 5px solid rgb(2,2,2);
-    border-radius: 40px;
-
-    width: 500px;
-    min-height: 500px;
+    margin: 30px auto;
+    padding: 25px;
 
     box-sizing: border-box;
+    text-align: center;
+
+    border: 3px solid black;
+    border-radius: 40px;
 
     background: rgba(255,255,255,0.06);
     backdrop-filter: blur(10px);
@@ -379,21 +386,20 @@ h2 {
 
 .container2 {
     width: 90%;
-    max-width: 900px;
+    max-width: 1000px;
     min-height: 450px;
 
     margin: 50px auto;
-    padding: 30px;
+    padding: 25px;
 
+    box-sizing: border-box;
     text-align: center;
 
     background: rgba(255,255,255,0.06);
-    border: 3px solid rgb(15,14,14);
+    border: 3px solid #0f0e0e;
     border-radius: 40px;
 
-    box-sizing: border-box;
     backdrop-filter: blur(10px);
-
     scroll-snap-align: start;
     animation: glow 2s infinite alternate;
 
@@ -451,8 +457,41 @@ li:hover {
 }
 
 /* ============================= */
-/* IMAGES */
+/* RESPONSIVE IMAGES */
 /* ============================= */
+
+img {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+    margin: 15px auto;
+}
+
+/* NAVBAR IMAGES */
+
+.navbar img {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.logo img {
+    width: 80px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* SPECIAL IMAGES */
 
 #home1 {
     width: 50px;
@@ -464,26 +503,15 @@ li:hover {
     box-shadow: none;
 }
 
-img {
-    width: 700px;
-    max-width: 100%;
-
-    border-radius: 30px;
-    box-shadow: 0 0 20px rgba(0,0,0,.5);
-
-    align-items: center;
-    margin-left: 4%;
-}
-
 #brend_za_vino {
     width: 400px;
     max-width: 100%;
+    height: auto;
 
     border-radius: 30px;
     box-shadow: 0 0 20px rgba(0,0,0,.5);
 
-    align-items: center;
-    margin-left: 0;
+    margin: 15px auto;
 }
 
 /* ============================= */
@@ -543,6 +571,10 @@ hr {
     color: white;
 }
 
+/* ============================= */
+/* KOCKA BOX */
+/* ============================= */
+
 div.kocka {
     width: 90%;
     max-width: 900px;
@@ -556,7 +588,7 @@ div.kocka {
     box-sizing: border-box;
 
     background: rgba(255,255,255,0.06);
-    border: 3px solid rgb(0,0,0);
+    border: 3px solid black;
     border-radius: 40px;
 
     backdrop-filter: blur(10px);
@@ -564,7 +596,7 @@ div.kocka {
     scroll-snap-align: start;
     animation: glow 2s infinite alternate;
 
-    box-shadow: 0 0 30px rgba(105,105,105,1.3);
+    box-shadow: 0 0 30px rgba(105,105,105,0.5);
 }
 
 .kocka:hover {
@@ -575,6 +607,51 @@ div.kocka {
     box-shadow:
         0 0 1px rgb(150,150,150),
         0 0 20px rgb(151,150,150);
+}
+
+/* ============================= */
+/* MOBILE LAYOUT */
+/* ============================= */
+
+@media (max-width: 700px) {
+
+    .box1,
+    .container2,
+    div.kocka {
+        width: 95%;
+        min-height: auto;
+        margin: 25px auto;
+        padding: 15px;
+    }
+
+    .item-name {
+        width: 95%;
+        font-size: 25px;
+        padding: 12px;
+        margin: 8px auto;
+    }
+
+    h1 {
+        font-size: 220%;
+    }
+
+    h2 {
+        font-size: 150%;
+    }
+
+    #cena {
+        font-size: 28px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    #brend_za_vino {
+        width: 100%;
+        max-width: 400px;
+    }
 }
 
 /* ============================= */
