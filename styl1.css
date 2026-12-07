@@ -1,40 +1,22 @@
 
 /* ============================= */
-/* THEME SETTINGS */
-/* ============================= */
-
-:root {
-    color-scheme: dark;
-
-    --bg: #160909;
-    --text: #f5f5f7;
-    --card: #241014;
-    --border: #351014;
-    --accent: #a83242;
-}
-
-[data-theme="dark"] {
-    color-scheme: dark;
-
-    --bg: #0b0b0e;
-    --text: #f5f5f7;
-    --card: #18181d;
-    --border: #303038;
-    --accent: #9285ff;
-}
-
-/* ============================= */
-/* BODY */
+/* GENERAL SETTINGS */
 /* ============================= */
 
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
+    min-height: 100vh;
+
     background: var(--bg);
-    color: var(--text);
 
     background-image:
         radial-gradient(
@@ -53,24 +35,51 @@ body {
     background-position: center;
     background-size: cover;
 
-    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
 
     transition: background .3s ease, color .3s ease;
 }
 
-html {
-    scroll-behavior: smooth;
-    -webkit-overflow-scrolling: touch;
+
+/* ============================= */
+/* LIGHT MODE */
+/* ============================= */
+
+:root {
+    color-scheme: dark;
+
+    --bg: #160909;
+    --text: #f5f5f7;
+    --card: #241014;
+    --border: #351014;
+    --accent: #a83242;
 }
+
+
+/* ============================= */
+/* DARK MODE */
+/* ============================= */
+
+[data-theme="dark"] {
+
+    color-scheme: dark;
+
+    --bg: #0b0b0e;
+    --text: #f5f5f7;
+    --card: #18181d;
+    --border: #303038;
+    --accent: #9285ff;
+}
+
 
 /* ============================= */
 /* NAVBAR */
 /* ============================= */
 
 .navbar {
+
     width: 100%;
     min-height: 85px;
 
@@ -87,8 +96,10 @@ html {
     z-index: 1000;
 
     border-radius: 17px;
+
     box-shadow: 0 5px 20px rgba(0,0,0,0.4);
 }
+
 
 /* LOGO */
 
@@ -98,6 +109,7 @@ html {
 }
 
 .logo img {
+
     width: 80px;
     height: auto;
 
@@ -108,20 +120,21 @@ html {
     box-shadow: none;
 }
 
+
 /* NAVIGATION LINKS */
 
 .nav-links {
+
     display: flex;
     align-items: center;
     gap: 20px;
 
     margin: 0;
     padding: 0;
-
-    list-style: none;
 }
 
 .nav-links a {
+
     display: flex;
     align-items: center;
     justify-content: center;
@@ -132,20 +145,17 @@ html {
     border: 1px solid #444;
     border-radius: 12px;
 
-    font-size: 20px;
-    color: white;
-    text-decoration: none;
-
     transition: .3s;
 }
 
 .nav-links a:hover {
+
     background: #333;
     transform: translateY(-3px);
-    color: #c4b5fd;
 }
 
 .nav-links img {
+
     width: 30px;
     height: 30px;
 
@@ -156,9 +166,11 @@ html {
     box-shadow: none;
 }
 
+
 /* BACK BUTTON */
 
 .back {
+
     display: flex;
     align-items: center;
     justify-content: center;
@@ -179,6 +191,7 @@ html {
 }
 
 .back img {
+
     width: 30px;
     height: 30px;
 
@@ -187,20 +200,24 @@ html {
 }
 
 .back:hover {
+
     background: #333;
     transform: translateY(-3px);
-    color: #c4b5fd;
 }
 
+
+/* ============================= */
 /* THEME BUTTON */
+/* ============================= */
 
 #mode {
+
     display: flex;
     align-items: center;
-    margin: 0;
 }
 
 .theme-toggle {
+
     display: flex;
     align-items: center;
     gap: 10px;
@@ -210,16 +227,16 @@ html {
     border: 1px solid #444;
     border-radius: 30px;
 
-    background: var(--card);
-    color: var(--text);
+    background: rgba(255,255,255,0.08);
+    color: white;
 
     cursor: pointer;
     transition: .3s;
 }
 
 .theme-toggle:hover {
+
     background: var(--accent);
-    color: white;
     transform: scale(1.05);
 }
 
@@ -227,16 +244,364 @@ html {
     font-size: 20px;
 }
 
+#themeText {
+    font-size: 15px;
+}
+
+
 /* ============================= */
-/* RESPONSIVE NAVBAR */
+/* PAGE TITLE */
+/* ============================= */
+
+h1 {
+
+    color: var(--text);
+
+    font-size: 350%;
+    text-align: center;
+
+    margin-top: 40px;
+    margin-bottom: 30px;
+
+    letter-spacing: 3px;
+
+    text-shadow: 5px 5px 5px black;
+}
+
+
+/* ============================= */
+/* MAIN CONTAINER */
+/* ============================= */
+
+#container1 {
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+
+    gap: 30px;
+    padding: 20px;
+}
+
+
+/* ============================= */
+/* DRINK BOXES */
+/* ============================= */
+
+.kocka {
+
+    width: 90%;
+    max-width: 900px;
+    min-height: 450px;
+
+    margin: 30px auto;
+    padding: 30px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,0.06);
+
+    border: 3px solid black;
+    border-radius: 40px;
+
+    backdrop-filter: blur(10px);
+
+    animation: glow 2s infinite alternate;
+
+    box-shadow: 0 0 30px rgba(105,105,105,0.5);
+
+    transition: .4s;
+}
+
+.kocka:hover {
+
+    border-color: #424242;
+
+    background: rgba(19,18,18,0.1);
+
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 0 1px rgb(150,150,150),
+        0 0 20px rgb(151,150,150);
+}
+
+
+/* ============================= */
+/* DRINK IMAGES */
+/* ============================= */
+
+.kocka img {
+
+    display: block;
+
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+    margin: 15px auto;
+}
+
+
+/* ============================= */
+/* DRINK NAMES */
+/* ============================= */
+
+#zaime {
+
+    color: white;
+
+    font-size: 140%;
+    text-align: center;
+
+    margin-top: 40px;
+    margin-bottom: 30px;
+
+    letter-spacing: 3px;
+
+    text-shadow: 5px 5px 5px black;
+}
+
+
+/* ============================= */
+/* PRICES */
+/* ============================= */
+
+#cena {
+
+    font-size: 40px;
+    color: white;
+
+    font-weight: bold;
+
+    text-shadow: 5px 5px 5px black;
+
+    text-align: center;
+}
+
+
+/* ============================= */
+/* OTHER DRINKS CONTAINER */
+/* ============================= */
+
+.container2 {
+
+    width: 90%;
+    max-width: 1000px;
+    min-height: 450px;
+
+    margin: 50px auto;
+    padding: 25px;
+
+    text-align: center;
+
+    background: rgba(255,255,255,0.06);
+
+    border: 3px solid #0f0e0e;
+    border-radius: 40px;
+
+    backdrop-filter: blur(10px);
+
+    animation: glow 2s infinite alternate;
+
+    box-shadow: 0 0 22px rgba(252,250,250,0.3);
+}
+
+
+/* ============================= */
+/* LISTS */
+/* ============================= */
+
+ul {
+
+    color: white;
+
+    font-size: 180%;
+
+    margin: 20px;
+    padding-left: 18px;
+
+    text-align: left;
+}
+
+li {
+
+    padding-left: 30px;
+
+    font-size: 160%;
+
+    margin: 13px;
+
+    transition: .3s;
+
+    text-shadow: 5px 5px 5px black;
+}
+
+li:hover {
+
+    color: rgb(85,85,83);
+
+    transform: translateX(8px);
+}
+
+
+/* ============================= */
+/* ITEM NAME */
+/* ============================= */
+
+.item-name {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 90%;
+
+    padding: 14px 20px;
+    margin: 8px auto;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.09),
+        rgba(255,255,255,0.02)
+    );
+
+    border: 1px solid rgba(49,49,48,0.35);
+    border-radius: 12px;
+
+    color: #f3eee1;
+
+    font-size: 48px;
+    letter-spacing: 1px;
+
+    box-shadow: 0 4px 5px rgba(187,183,183,0.25);
+
+    transition: all .3s ease;
+}
+
+.item-name:hover {
+
+    border-color: #424242;
+
+    background: rgba(73,73,73,0.1);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 18px rgba(54,54,54,0.15);
+}
+
+
+/* ITEM PRICE */
+
+#zacena {
+
+    border: none;
+    box-shadow: none;
+
+    font-size: 85%;
+
+    outline: none;
+
+    background: transparent;
+    color: white;
+
+    font-weight: bold;
+}
+
+
+/* ============================= */
+/* HR */
+/* ============================= */
+
+hr {
+
+    width: 100%;
+    color: white;
+}
+
+
+/* ============================= */
+/* LINKS */
+/* ============================= */
+
+a {
+
+    color: var(--text);
+
+    text-decoration: none;
+
+    transition: .3s;
+}
+
+a:hover {
+
+    color: #c4b5fd;
+}
+
+
+/* ============================= */
+/* ANIMATIONS */
+/* ============================= */
+
+@keyframes glow {
+
+    from {
+
+        box-shadow: 0 0 10px rgba(255,255,255,0.1);
+
+    }
+
+    to {
+
+        box-shadow: 0 0 25px rgba(255,255,255,0.3);
+
+    }
+}
+
+
+/* ============================= */
+/* TABLETS */
+/* ============================= */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 8px 20px;
+    }
+
+    .kocka {
+        width: 90%;
+        min-height: auto;
+    }
+
+    .item-name {
+        font-size: 35px;
+    }
+
+}
+
+
+/* ============================= */
+/* MOBILE PHONES */
 /* ============================= */
 
 @media (max-width: 700px) {
 
+    /* NAVBAR */
+
     .navbar {
+
         min-height: 70px;
         padding: 8px 12px;
-        gap: 8px;
+
+        border-radius: 10px;
     }
 
     .logo img {
@@ -259,6 +624,7 @@ html {
     }
 
     .theme-toggle {
+
         padding: 9px;
         gap: 5px;
     }
@@ -266,362 +632,53 @@ html {
     #themeText {
         display: none;
     }
-}
 
-/* ============================= */
-/* THEME CARD */
-/* ============================= */
 
-.card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    padding: 25px;
-    border-radius: 15px;
-}
+    /* PAGE */
 
-/* ============================= */
-/* MENU ITEMS */
-/* ============================= */
+    h1 {
+        font-size: 220%;
+        margin-top: 25px;
+    }
 
-.item-name {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    #container1 {
+        gap: 15px;
+        padding: 10px;
+    }
 
-    width: 90%;
-    padding: 14px 20px;
-    margin: 8px auto;
 
-    background: linear-gradient(
-        135deg,
-        rgba(255,255,255,0.09),
-        rgba(255,255,255,0.02)
-    );
+    /* BOXES */
 
-    border: 1px solid rgba(49,49,48,0.35);
-    border-radius: 12px;
+    .kocka,
+    .container2 {
 
-    color: #f3eee1;
-    font-size: 48px;
-    letter-spacing: 1px;
-
-    box-shadow: 0 4px 5px rgba(187,183,183,0.25);
-    transition: all .3s ease;
-}
-
-.item-name:hover {
-    border-color: #424242;
-    background: rgba(73,73,73,0.1);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(54,54,54,0.15);
-}
-
-/* ============================= */
-/* HEADINGS */
-/* ============================= */
-
-h1 {
-    color: white;
-    font-size: 350%;
-    position: relative;
-    text-align: center;
-
-    margin-top: 40px;
-    margin-bottom: 30px;
-
-    letter-spacing: 3px;
-    text-shadow: 5px 5px 5px black;
-}
-
-h2 {
-    color: white;
-    font-size: 200%;
-    position: relative;
-    text-align: left;
-
-    margin-top: 40px;
-    margin-bottom: 30px;
-
-    letter-spacing: 3px;
-    text-shadow: 5px 5px 5px black;
-}
-
-#zaime {
-    font-size: 140%;
-    text-align: center;
-}
-
-/* ============================= */
-/* RESPONSIVE BOXES */
-/* ============================= */
-
-.box1 {
-    width: 90%;
-    max-width: 1050px;
-    min-height: 450px;
-
-    margin: 30px auto;
-    padding: 25px;
-
-    box-sizing: border-box;
-    text-align: center;
-
-    border: 3px solid black;
-    border-radius: 40px;
-
-    background: rgba(255,255,255,0.06);
-    backdrop-filter: blur(10px);
-
-    scroll-snap-align: start;
-    animation: glow 2s infinite alternate;
-}
-
-#container1 {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-    justify-content: center;
-    gap: 30px;
-}
-
-.container2 {
-    width: 90%;
-    max-width: 1000px;
-    min-height: 450px;
-
-    margin: 50px auto;
-    padding: 25px;
-
-    box-sizing: border-box;
-    text-align: center;
-
-    background: rgba(255,255,255,0.06);
-    border: 3px solid #0f0e0e;
-    border-radius: 40px;
-
-    backdrop-filter: blur(10px);
-    scroll-snap-align: start;
-    animation: glow 2s infinite alternate;
-
-    box-shadow: 0 0 22px rgba(252,250,250,0.3);
-}
-
-/* ============================= */
-/* LISTS */
-/* ============================= */
-
-ul {
-    color: white;
-    font-size: 180%;
-    margin: 20px;
-    padding-left: 18px;
-    text-align: left;
-}
-
-li {
-    padding-left: 30px;
-    font-size: 160%;
-    margin: 13px;
-
-    transition: .3s;
-    text-shadow: 5px 5px 5px black;
-}
-
-li:hover {
-    color: rgb(85,85,83);
-    transform: translateX(8px);
-}
-
-/* ============================= */
-/* PRICES */
-/* ============================= */
-
-#cena {
-    font-size: 40px;
-    color: white;
-    font-weight: bold;
-    text-shadow: 5px 5px 5px black;
-    text-align: center;
-}
-
-#zacena {
-    border: none;
-    box-shadow: none;
-
-    font-size: 85%;
-    outline: none;
-
-    background: transparent;
-    color: white;
-    font-weight: bold;
-}
-
-/* ============================= */
-/* RESPONSIVE IMAGES */
-/* ============================= */
-
-img {
-    display: block;
-
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-
-    object-fit: contain;
-
-    border-radius: 20px;
-    box-shadow: 0 0 20px rgba(0,0,0,0.5);
-
-    margin: 15px auto;
-}
-
-/* NAVBAR IMAGES */
-
-.navbar img {
-    width: 30px;
-    height: 30px;
-    margin: 0;
-    border-radius: 0;
-    box-shadow: none;
-}
-
-.logo img {
-    width: 80px;
-    height: auto;
-    border-radius: 10px;
-}
-
-/* SPECIAL IMAGES */
-
-#home1 {
-    width: 50px;
-    border-radius: 0;
-    padding-right: 0;
-    padding-left: 0;
-    margin-left: 2%;
-    background-color: transparent;
-    box-shadow: none;
-}
-
-#brend_za_vino {
-    width: 400px;
-    max-width: 100%;
-    height: auto;
-
-    border-radius: 30px;
-    box-shadow: 0 0 20px rgba(0,0,0,.5);
-
-    margin: 15px auto;
-}
-
-/* ============================= */
-/* TEXT */
-/* ============================= */
-
-#sostojki {
-    color: white;
-    text-align: center;
-    text-shadow: 5px 5px 5px black;
-}
-
-a {
-    font-size: 30px;
-    color: white;
-    text-decoration: none;
-    transition: .3s;
-}
-
-a:hover {
-    color: rgb(71,71,71);
-}
-
-/* ============================= */
-/* OTHER ELEMENTS */
-/* ============================= */
-
-#navdiv {
-    background: #2b2118;
-    height: 75px;
-
-    display: flex;
-    align-items: center;
-
-    padding: 0 50px;
-
-    top: 0;
-    z-index: 1000;
-
-    flex-direction: row;
-    position: sticky;
-
-    font-size: 10px;
-}
-
-#navdiv::-webkit-scrollbar {
-    display: none;
-}
-
-#L {
-    width: 60px;
-    border-radius: 0;
-}
-
-hr {
-    width: 100%;
-    color: white;
-}
-
-/* ============================= */
-/* KOCKA BOX */
-/* ============================= */
-
-div.kocka {
-    width: 90%;
-    max-width: 900px;
-    min-height: 450px;
-
-    margin: 50px auto;
-    margin-bottom: 12%;
-    padding: 30px;
-
-    text-align: center;
-    box-sizing: border-box;
-
-    background: rgba(255,255,255,0.06);
-    border: 3px solid black;
-    border-radius: 40px;
-
-    backdrop-filter: blur(10px);
-
-    scroll-snap-align: start;
-    animation: glow 2s infinite alternate;
-
-    box-shadow: 0 0 30px rgba(105,105,105,0.5);
-}
-
-.kocka:hover {
-    border-color: #424242;
-    background: rgba(19,18,18,0.1);
-    transform: translateY(-10px);
-
-    box-shadow:
-        0 0 1px rgb(150,150,150),
-        0 0 20px rgb(151,150,150);
-}
-
-/* ============================= */
-/* MOBILE LAYOUT */
-/* ============================= */
-
-@media (max-width: 700px) {
-
-    .box1,
-    .container2,
-    div.kocka {
         width: 95%;
         min-height: auto;
+
         margin: 25px auto;
         padding: 15px;
+
+        border-radius: 20px;
+    }
+
+
+    /* IMAGES */
+
+    .kocka img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 12px;
+    }
+
+
+    /* TEXT */
+
+    #zaime {
+        font-size: 120%;
+    }
+
+    #cena {
+        font-size: 28px;
     }
 
     .item-name {
@@ -631,39 +688,50 @@ div.kocka {
         margin: 8px auto;
     }
 
-    h1 {
-        font-size: 220%;
+    ul {
+        margin: 10px;
+        padding-left: 5px;
     }
 
-    h2 {
-        font-size: 150%;
+    li {
+        padding-left: 5px;
+        font-size: 110%;
+        margin: 10px;
     }
 
-    #cena {
-        font-size: 28px;
-    }
-
-    img {
-        width: 100%;
-        height: auto;
-    }
-
-    #brend_za_vino {
-        width: 100%;
-        max-width: 400px;
-    }
 }
 
+
 /* ============================= */
-/* ANIMATION */
+/* SMALL PHONES */
 /* ============================= */
 
-@keyframes glow {
-    from {
-        box-shadow: 0 0 10px rgba(255,255,255,0.1);
+@media (max-width: 380px) {
+
+    .logo img {
+        width: 45px;
     }
 
-    to {
-        box-shadow: 0 0 25px rgba(255,255,255,0.3);
+    .nav-links {
+        gap: 4px;
     }
+
+    .nav-links img,
+    .back img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .theme-toggle {
+        padding: 7px;
+    }
+
+    h1 {
+        font-size: 180%;
+    }
+
+    .item-name {
+        font-size: 19px;
+    }
+
 }
