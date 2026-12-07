@@ -376,10 +376,10 @@ h1 {
 
 #cena {
 
-    font-size: 40px;
+    font-size: 30px;
     color: white;
 
-    font-weight: bold;
+    font-weight: none;
 
     text-shadow: 5px 5px 5px black;
 
