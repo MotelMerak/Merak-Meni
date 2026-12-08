@@ -565,8 +565,8 @@ div.kocka{
     }
 
     .kocka {
-        width: 100%;
-        min-height: 50%;
+        width: 300%;
+        min-height: auto;
         margin: 25px auto;
         margin-bottom: 30px;
         padding: 15px;
