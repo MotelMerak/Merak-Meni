@@ -736,3 +736,100 @@ a:hover {
     }
 
 }
+
+
+
+/* PHONE VIEW */
+@media (max-width: 700px) {
+
+    .navbar {
+        min-height: 70px;
+        padding: 8px 12px;
+        border-radius: 10px;
+    }
+
+    .logo img {
+        width: 55px;
+    }
+
+    .nav-links {
+        gap: 7px;
+    }
+
+    .nav-links a,
+    .back {
+        padding: 8px;
+    }
+
+    .nav-links img,
+    .back img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .theme-toggle {
+        padding: 9px;
+        gap: 5px;
+    }
+
+    #themeText {
+        display: none;
+    }
+
+    #container1 {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .box1 {
+        width: 95%;
+        max-width: 900px;
+        margin: 25px auto;
+        box-sizing: border-box;
+    }
+
+    #brend_za_vino {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+
+    #p2 {
+        font-size: 25px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .box1 {
+        width: 90%;
+        max-width: 400px;
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    #brend_za_vino {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+        margin: 10px auto;
+        border-radius: 15px;
+    }
+
+    #p2 {
+        font-size: 22px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 380px) {
+    #brend_za_vino {
+        max-width: 230px;
+    }
+}
