@@ -683,10 +683,13 @@ a:hover {
     }
 
     .item-name {
-        width: 95%;
+        width: 100%;
         font-size: 25px;
         padding: 12px;
         margin: 8px auto;
+    }
+    #zacena{
+        margin-left: 7%;
     }
 
     ul {
