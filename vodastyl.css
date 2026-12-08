@@ -574,11 +574,12 @@ div.kocka{
     }
 
     .kocka img {
-        width: 100%;
+        width: 110%;
         max-width: 400px;
         height: auto;
         margin: 15px auto;
         border-radius: 12px;
+        margin-left: -5.58%;
     }
 
     h1 {
