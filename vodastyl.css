@@ -565,7 +565,7 @@ div.kocka{
     }
 
     .kocka {
-        width: 300%;
+        width: 95%;
         min-height: auto;
         margin: 25px auto;
         margin-bottom: 30px;
@@ -582,16 +582,16 @@ div.kocka{
     }
 
     h2 {
-        font-size: 125%;
+        font-size: 110%;
     }
 
     #sostojki {
-        font-size: 24px;
+        font-size: 17px;
     }
 
     #cena {
-        font-size: 28px;
-        text-align: center;
+        font-size: 20px;
+        text-align: left;
     }
 
     ul {
