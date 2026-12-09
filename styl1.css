@@ -307,7 +307,7 @@ h1 {
 
     backdrop-filter: blur(10px);
 
-    animation: glow 2s infinite alternate;
+    animation: glow 0ms infinite alternate;
 
     box-shadow: 0 0 7px rgba(105,105,105,0.5);
 
