@@ -300,9 +300,9 @@ h1 {
 
     text-align: center;
 
-    background: rgba(255,255,255,0.06);
+    background: rgb(30, 30, 30);
 
-    border: 3px solid black;
+    border: 2px solid black;
     border-radius: 40px;
 
     backdrop-filter: blur(10px);
@@ -835,4 +835,15 @@ a:hover {
     #brend_za_vino {
         max-width: 230px;
     }
+}
+
+html {
+    background: #191919 !important;
+    background-image: none !important;
+}
+
+body {
+    background: #191919 !important;
+    background-image: none !important;
+    background-color: #191919 !important;
 }

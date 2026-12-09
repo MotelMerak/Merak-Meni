@@ -538,3 +538,15 @@ img{
         font-size: 150%;
     }
 }
+
+
+html {
+    background: #191919 !important;
+    background-image: none !important;
+}
+
+body {
+    background: #191919 !important;
+    background-image: none !important;
+    background-color: #191919 !important;
+}
