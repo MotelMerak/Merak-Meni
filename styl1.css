@@ -309,7 +309,7 @@ h1 {
 
     animation: glow 2s infinite alternate;
 
-    box-shadow: 0 0 30px rgba(105,105,105,0.5);
+    box-shadow: 0 0 7px rgba(105,105,105,0.5);
 
     transition: .4s;
 }
