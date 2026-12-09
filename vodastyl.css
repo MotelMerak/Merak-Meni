@@ -391,7 +391,7 @@ div.kocka{
     transform: translateY(-10px);
     box-shadow:
         0 0 1px rgb(150, 150, 150),
-        0 0 20px rgb(36, 35, 35);
+        0 0 20px rgb(150, 150, 150);
 }
 #naslov{
     text-align: center;
