@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="mk">
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Топло пред јадење</title>
+    <title data-i18n="warm_app_page_title">Топло пред јадење</title>
 </head>
 <body>
 
-    
 <nav class="navbar">
 
     <div class="logo">
@@ -31,139 +30,119 @@
 
     </div>
 
-    <div id="mode">
+   <div id="mode">
         <button id="themeToggle" class="theme-toggle">
             <span id="themeIcon">☀️</span>
             <span id="themeText">Light Mode</span>
         </button>
+
+        <select id="languageSelect" onchange="setLanguage(this.value)">
+            <option value="mk">Македонски</option>
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+        </select>
+
     </div>
 
 </nav>
-    
-<h1 id="naslov">Топло пред јадење</h1>
+
+<h1 id="naslov" data-i18n="warm_app_heading">Топло пред јадење</h1>
 
 <div class="kocka">
     <ul>
-        
-    <br>
-    <img src="prsti.jpg" alt="Пилешки прсти" width="400">
-    <h1>Пилешки прсти</h1>
-    <p id="cena">Цена: 250 ден.</p>
-    
-    
-    </ul>
- </div>
-
- <div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="mala pohovana daska.png" alt="Мала похована даска" width="400">
-    <h1>Мала похована даска</h1>
-    <p id="cena">Цена: 500 ден.</p>
-    
-    
-    </ul>
- </div>
-
- <div class="kocka">
-     <ul>
-    
-         <br>
-    <img src="gabi.png"  width="400">
-    <h1>Шампињони на плотна</h1>
-    <p id="cena">Цена: 150 ден.</p>
-    
-    
+        <br>
+        <img src="prsti.jpg" alt="Пилешки прсти" width="400">
+        <h1 data-i18n="warm_app_chicken_fingers_name">Пилешки прсти</h1>
+        <p id="cena" data-i18n="warm_app_chicken_fingers_price">Цена: 250 ден.</p>
     </ul>
 </div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="golema pohovana daska.png" alt="Голема похована даска" width="400">
-    <h1>Голема похована даска</h1>
-    <p id="cena">Цена: 800 ден.</p>
-    
-    
-    </ul>
- </div>
-
- <div class="kocka">
-    <ul>
-        
-    <br>
-    <img src="cips tikvicki.png" alt="Чипс тикв" width="400">
-    <h1>Чипс тикви</h1>
-    <p id="cena">Цена: 150 ден.</p>
-    
-    
-    </ul>
- </div>
-
- <div class="kocka">
-    <ul>
-        
-    <br>
-    <img src="Zezeno sirenje.png" alt="Жежено сирење" width="400">
-    <h1>Жежено сирење</h1>
-    <p id="cena">Цена: 160 ден.</p>
-    
-    
-    </ul>
- </div>
-
- <div class="kocka">
-     <ul>
-    
-    <br>
-    <img src="pohovan kaskaval.png"  width="400">
-    <h1>Похован кашкавал</h1>
-    <p id="cena">Цена: 150 ден.</p>
-    
-    
-    </ul>
- </div>
-
- <div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="pohovanai_tikvi.png"  width="400">
-    <h1>Поховани тикви</h1>
-    <p id="cena">Цена: 200 ден.</p>
-    
-    
-    </ul>
- </div>
- 
- <div class="kocka">
-    <ul>
-    
         <br>
-    <img src="tikvi_na_skara.png"  width="400">
-    <h1>Тиквички на скара</h1>
-    <p id="cena">Цена: 150 ден.</p>
-    
-    
+        <img src="mala pohovana daska.png" alt="Мала похована даска" width="400">
+        <h1 data-i18n="warm_app_small_board_name">Мала похована даска</h1>
+        <p id="cena" data-i18n="warm_app_small_board_price">Цена: 500 ден.</p>
     </ul>
- </div>
- 
- 
- <div id="container">
- <div class="container2">
-     <hr>
-     <ul>
-         <li id="skara"><span class="item-name">Похована зденка <span id="zacena">50 ден </span></span></li>
-         <li id="skara"><span class="item-name">Похована пирошка <span id="zacena">60 ден </span></span></li>
-         <li id="skara"><span class="item-name">Солена палачинка <span id="zacena">100 ден </span></span></li>
-         <li id="skara"><span class="item-name">Поховани габички <span id="zacena">180 ден </span></span></li>
-         <li id="skara"><span class="item-name">Врган на плотна  <span id="zacena">500 ден </span></li>
-     <hr>
-      
- </div>
- </div>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="gabi.png" alt="Шампињони на плотна" width="400">
+        <h1 data-i18n="warm_app_mushrooms_name">Шампињони на плотна</h1>
+        <p id="cena" data-i18n="warm_app_mushrooms_price">Цена: 150 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="golema pohovana daska.png" alt="Голема похована даска" width="400">
+        <h1 data-i18n="warm_app_large_board_name">Голема похована даска</h1>
+        <p id="cena" data-i18n="warm_app_large_board_price">Цена: 800 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="cips tikvicki.png" alt="Чипс тикви" width="400">
+        <h1 data-i18n="warm_app_zucchini_chips_name">Чипс тикви</h1>
+        <p id="cena" data-i18n="warm_app_zucchini_chips_price">Цена: 150 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="Zezeno sirenje.png" alt="Жежено сирење" width="400">
+        <h1 data-i18n="warm_app_hot_cheese_name">Жежено сирење</h1>
+        <p id="cena" data-i18n="warm_app_hot_cheese_price">Цена: 160 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="pohovan kaskaval.png" alt="Похован кашкавал" width="400">
+        <h1 data-i18n="warm_app_fried_kaskaval_name">Похован кашкавал</h1>
+        <p id="cena" data-i18n="warm_app_fried_kaskaval_price">Цена: 150 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="pohovanai_tikvi.png" alt="Поховани тикви" width="400">
+        <h1 data-i18n="warm_app_fried_zucchini_name">Поховани тикви</h1>
+        <p id="cena" data-i18n="warm_app_fried_zucchini_price">Цена: 200 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="tikvi_na_skara.png" alt="Тиквички на скара" width="400">
+        <h1 data-i18n="warm_app_grilled_zucchini_name">Тиквички на скара</h1>
+        <p id="cena" data-i18n="warm_app_grilled_zucchini_price">Цена: 150 ден.</p>
+    </ul>
+</div>
+
+<div id="container">
+<div class="container2">
+    <hr>
+    <ul>
+        <li id="skara"><span class="item-name"><span data-i18n="warm_app_fried_zdenka_name">Похована зденка</span> <span id="zacena" data-i18n="warm_app_fried_zdenka_price">50 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="warm_app_fried_piroshka_name">Похована пирошка</span> <span id="zacena" data-i18n="warm_app_fried_piroshka_price">60 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="warm_app_savory_pancake_name">Солена палачинка</span> <span id="zacena" data-i18n="warm_app_savory_pancake_price">100 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="warm_app_fried_mushrooms_name">Поховани габички</span> <span id="zacena" data-i18n="warm_app_fried_mushrooms_price">180 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="warm_app_vrgan_name">Врган на плотна</span> <span id="zacena" data-i18n="warm_app_vrgan_price">500 ден</span></span></li>
+    </ul>
+    <hr>
+</div>
+</div>
+
 <script src="script1.js" defer></script>
 </body>
 </html>

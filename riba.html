@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html>
- <head>
+<html lang="mk">
+<head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Риба </title>
- </head>
- <body>
+    <title data-i18n="fish_page_title">Риба</title>
+</head>
+<body>
 
-      
 <nav class="navbar">
 
     <div class="logo">
@@ -36,53 +35,46 @@
             <span id="themeIcon">☀️</span>
             <span id="themeText">Light Mode</span>
         </button>
+
+        <select id="languageSelect" onchange="setLanguage(this.value)">
+            <option value="mk">Македонски</option>
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+        </select>
+
     </div>
 
 </nav>
-   
 
-<h1 id="naslov">Риба</h1>
+<h1 id="naslov" data-i18n="fish_heading">Риба</h1>
 
-
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    
-    <br>
-   <img src="pastramka.png" width="400">
-   <h1>Пастрамка 1кг</h1>
-    <p id="cena">Цена: 800 ден.</p>
-    
-    
-    
+        <br>
+        <img src="pastramka.png" width="400" alt="Trout 1kg">
+        <h1 data-i18n="fish_trout_name">Пастрамка 1кг</h1>
+        <p id="cena" data-i18n="fish_trout_price">Цена: 800 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    
-    <br>
-    <img src="krap.png" width="400">
-    <h1>Крап 1кг</h1>
-    <p id="cena">Цена: 1000 ден.</p>
-    
-    
+        <br>
+        <img src="krap.png" width="400" alt="Carp 1kg">
+        <h1 data-i18n="fish_carp_name">Крап 1кг</h1>
+        <p id="cena" data-i18n="fish_carp_price">Цена: 1000 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    
-    <br>
-    <img src="losos.png" width="400">
-    <h1>Лосос</h1>
-    <p id="cena">Цена: 650 ден.</p>
-    
-    
+        <br>
+        <img src="losos.png" width="400" alt="Salmon">
+        <h1 data-i18n="fish_salmon_name">Лосос</h1>
+        <p id="cena" data-i18n="fish_salmon_price">Цена: 650 ден.</p>
     </ul>
- </div>
+</div>
+
 <script src="script1.js" defer></script>
 </body>
 </html>

@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="mk">
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Скара</title>
+    <title data-i18n="grill_page_title">Скара</title>
 </head>
 <body>
 
-    
-    <nav class="navbar">
+<nav class="navbar">
 
     <div class="logo">
         <img src="Logo Motel Merak.jpg" alt="Motel Merak Logo">
@@ -32,61 +31,54 @@
     </div>
 
     <div id="mode">
-        <button id="themeToggle" class="theme-toggle">
-            <span id="themeIcon">☀️</span>
-            <span id="themeText">Light Mode</span>
-        </button>
-    </div>
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 </nav>
-    
-    
-<h1 id="naslov">Скара</h1>
+
+<h1 id="naslov" data-i18n="grill_heading">Скара</h1>
 
 <div class="kocka">
     <ul>
-        
         <br>
-        <img src="vesalica.png"  width="400">
-        <h2>Свинска вешалица</h2>
-        <p id="cena">200 ден.</p>
-        
-        
+        <img src="vesalica.png" width="400" alt="Pork Vesalica">
+        <h2 data-i18n="grill_vesalica_name">Свинска вешалица</h2>
+        <p id="cena" data-i18n="grill_vesalica_price">200 ден.</p>
     </ul>
 </div>
 
 <div class="kocka">
     <ul>
-        
-    <br>
-    <img src="svinski_uvijac.png"  width="400">
-    <h2>Свински увијач</h2>
-    <p id="cena">200 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
         <br>
-        <img src="kebapi.png"  width="400">
-        <h2>Ќебапи</h2>
-    <p id="cena">20 ден.</p>
-    
-    
+        <img src="svinski_uvijac.png" width="400" alt="Pork Uvijac">
+        <h2 data-i18n="grill_pork_uvijac_card_name">Свински увијач</h2>
+        <p id="cena" data-i18n="grill_pork_uvijac_card_price">200 ден.</p>
     </ul>
 </div>
+
 <div class="kocka">
     <ul>
-    
-    <br>
-    <img src="makedonska_pleskavica.png"  width="400">
-    <h2>Македонска плескавица</h2>
-    <p id="cena">200 ден.</p>
-    
-    
+        <br>
+        <img src="kebapi.png" width="400" alt="Kebapi">
+        <h2 data-i18n="grill_kebapi_name">Ќебапи</h2>
+        <p id="cena" data-i18n="grill_kebapi_price">20 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="makedonska_pleskavica.png" width="400" alt="Macedonian Pleskavica">
+        <h2 data-i18n="grill_macedonian_pleskavica_name">Македонска плескавица</h2>
+        <p id="cena" data-i18n="grill_macedonian_pleskavica_price">200 ден.</p>
     </ul>
 </div>
 
@@ -94,24 +86,29 @@
 <div class="container2">
     <hr>
     <ul>
-        <li id="skara"><span class="item-name">Домашна кубаса <span id="zacena">80 ден </span></span> </li>
-        <li id="skara"><span class="item-name">Плескавица <span id="zacena">120 ден </span></span></li>
-        <li id="skara"><span class="item-name">Шарска плескавица <span id="zacena">250 ден </span></span></li>
-        <li id="skara"><span class="item-name">Мерак плескавица <span id="zacena">350 ден </span></span></li>
-        <li id="skara"><span class="item-name">Пилешки стек <span id="zacena">150 ден </span></span></li>
-        <li id="skara"><span class="item-name">Пилешки стек во сос <span id="zacena">300 ден </span></span></li>
-        <li id="skara"><span class="item-name">Пилешки ражнич <span id="zacena">180 ден </span></span></li>
-        <li id="skara"><span class="item-name">Пилешки увијач <span id="zacena">200 ден </span></span></li>
-        <li id="skara"><span class="item-name">Свински увијач <span id="zacena">200 ден </span></span></li>
-        <li id="skara"><span class="item-name">Пафлак 1кг <span id="zacena">700 ден </span></span></li>
-        <li id="skara"><span class="item-name">Свински врат 1кг <span id="zacena">700 ден </span></span></li>
-        <li id="skara"><span class="item-name">Пилешки батак на скара <span id="zacena">180 ден </span></span></li>
+            <ul>
+            <ul>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_homemade_sausage_name">Домашна кубаса</span> <span id="zacena" data-i18n="grill_homemade_sausage_price">80 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_pleskavica_name">Плескавица</span> <span id="zacena" data-i18n="grill_pleskavica_price">120 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_sharska_name">Шарска плескавица</span> <span id="zacena" data-i18n="grill_sharska_price">250 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_merak_pleskavica_name">Мерак плескавица</span> <span id="zacena" data-i18n="grill_merak_pleskavica_price">350 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_chicken_steak_name">Пилешки стек</span> <span id="zacena" data-i18n="grill_chicken_steak_price">150 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_chicken_steak_sauce_name">Пилешки стек во сос</span> <span id="zacena" data-i18n="grill_chicken_steak_sauce_price">300 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_chicken_skewer_name">Пилешки ражнич</span> <span id="zacena" data-i18n="grill_chicken_skewer_price">180 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_chicken_uvijac_name">Пилешки увијач</span> <span id="zacena" data-i18n="grill_chicken_uvijac_price">200 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_pork_uvijac_name">Свински увијач</span> <span id="zacena" data-i18n="grill_pork_uvijac_price">200 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_paflak_name">Пафлак 1кг</span> <span id="zacena" data-i18n="grill_paflak_price">700 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_pork_neck_name">Свински врат 1кг</span> <span id="zacena" data-i18n="grill_pork_neck_price">700 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="grill_chicken_drumstick_name">Пилешки батак на скара</span> <span id="zacena" data-i18n="grill_chicken_drumstick_price">180 ден</span></span></li>
     </ul>
-    <hr>  
+
+    </ul>
+
+    </ul>
+    <hr>
 </div>
 </div>
 
 <script src="script1.js" defer></script>
 </body>
 </html>
-

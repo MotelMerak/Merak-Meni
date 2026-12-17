@@ -1,15 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="mk">
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Салати</title>
+    <title data-i18n="salads_page_title">Салати</title>
 </head>
 <body>
 
-    
-   
 <nav class="navbar">
 
     <div class="logo">
@@ -33,265 +31,213 @@
     </div>
 
     <div id="mode">
-        <button id="themeToggle" class="theme-toggle">
-            <span id="themeIcon">☀️</span>
-            <span id="themeText">Light Mode</span>
-        </button>
-    </div>
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon"></span>
+        <span id="themeText"></span>
+    </button>
+
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
 </nav>
 
-    
-
-
-
-<h1 id="naslov">Салати</h1>
-<!-- <button onclick="change()">Click me</button> -->
+<h1 id="naslov" data-i18n="salads_heading">Салати</h1>
 
 <div class="kocka">
     <ul>
-    
-    <br>
-    <img src="cezar.png" width="400">
-    <h1>Цезар салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(марула, варено јајце, пилешко месо, кубети, цезар сос) </li>
-    </ul>
-    <p id="cena">300 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="makedonskasalata2.png"  width="400">
-    <h1>Македонска салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(домат, пиперка, кромид, маслинки, сирење, краставица) </li>
-    </ul>
-    <p id="cena">200 ден.</p>
-    
-    
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
         <br>
-        <img src="selska salata.png" width="400">
-        <h1>Селска салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(домат, печена пиперка, кромид, маслинки) </li>
-    </ul>
-    <p id="cena">200 ден.</p>
-    
-    
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-        
-        <br>
-        <img src="ovcarska salata.png"  width="400">
-    <h1>Овчарска салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(домат, печена пиперка, варено јајце, маслинки, сирење, суво месо) </li>
-    </ul>
-    <p id="cena">300 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="sopska.png" width="400">
-    <h1>Шопска салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(домат, краставица, сирење, кромид) </li>
-    </ul>
-    <p id="cena">200 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="vlaska salata.png" width="400">
-    <h1>Влашка салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(домат, краставица, сирење, пиперка) </li>
-    </ul>
-    <p id="cena">420 ден.</p>
-    
-    
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-        
-        <br>
-        <img src="mesana salta2.png" width="400">
-        <h1>Мешана салата за 1 лице</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(домат, краставица, морков, марула, зелка, цвекло, маслинки) </li>
-    </ul>
-    <p id="cena">100 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-        <br>
-        <img src="patlidzan salata.png" width="400">
-        <h1>Домат салата</h1>
-    <p id="cena">80 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-        
-    <br>
-    <img src="merak salata.png" width="400">
-    <h1>Мерак салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(печена пиперка, домат, кромид, лук, прас, магданос) </li>
-    </ul>
-    <p id="cena">280 ден.</p>
-    
-    
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="vitaminska.png" width="400">
-    <h1>Витаминска салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(морков, цвекло, зелка, јаболка, сончоглед, сусам) </li>
-    </ul>
-    <p id="cena">200 ден.</p>
-    
-    
-    </ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="kapreze.png" width="400">
-    <h1>Капрезе салата</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(моцарела, домат, песто сос)</il>
-        
-        </ul>
-    <p id="cena">330 ден.</p>
-    
-    
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-        
-    <br>
-    <img src="zelka.png" width="400">
-    <h1>Зелка салата</h1>
-    <p id="cena">80 ден.</p>
-    
-    
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="kompir salata.png" width="400">
-    <h1>Компир салата</h1>
-    <p id="cena">100 ден.</p>
-    
-
-</ul>
-</div>
-
-<div class="kocka">
-    <ul>
-        
-        <br>
-        <img src="tarator.png" width="400">
-        <h1>Таратор салата</h1>
-        <h3 id="sostojki">Состојки</h3>
+        <img src="cezar.png" width="400" alt="Caesar Salad">
+        <h1 data-i18n="salad_caesar_name">Цезар салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
         <ul>
-            <li>(млечна павлака, краставица, мелени ореви) </li>
+            <li data-i18n="salad_caesar_ing">(марула, варено јајце, пилешко месо, кубети, цезар сос)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_caesar_price">300 ден.</p>
     </ul>
-    <p id="cena">160 ден.</p>
-    
-    
-    
-    
-</ul>
 </div>
 
 <div class="kocka">
     <ul>
-        
         <br>
-    <img src="krastavica.png" width="400">
-    <h1>Краставица салата</h1>
-    <p id="cena">80 ден.</p>
-    
-    
-
+        <img src="makedonskasalata2.png" width="400" alt="Macedonian Salad">
+        <h1 data-i18n="salad_macedonian_name">Македонска салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_macedonian_ing">(домат, пиперка, кромид, маслинки, сирење, краставица)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_macedonian_price">200 ден.</p>
     </ul>
 </div>
 
 <div class="kocka">
     <ul>
-        
-    <br>
-    <img src="tursija.png" width="400">
-    <h1>Туршија</h1>
-    <h3 id="sostojki">Состојки</h3>
-    <ul>
-        <li>(кисела зелка, морков, домат, пиперка, карфиол) </li>
-    </ul>
-    <p id="cena">80 ден.</p>
-    
-
+        <br>
+        <img src="selska salata.png" width="400" alt="Village Salad">
+        <h1 data-i18n="salad_village_name">Селска салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_village_ing">(домат, печена пиперка, кромид, маслинки)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_village_price">200 ден.</p>
     </ul>
 </div>
 
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="ovcarska salata.png" width="400" alt="Shepherd Salad">
+        <h1 data-i18n="salad_shepherd_name">Овчарска салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_shepherd_ing">(домат, печена пиперка, варено јајце, маслинки, сирење, суво месо)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_shepherd_price">300 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="sopska.png" width="400" alt="Shopska Salad">
+        <h1 data-i18n="salad_shopska_name">Шопска салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_shopska_ing">(домат, краставица, сирење, кромид)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_shopska_price">200 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="vlaska salata.png" width="400" alt="Vlach Salad">
+        <h1 data-i18n="salad_vlach_name">Влашка салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_vlach_ing">(домат, краставица, сирење, пиперка)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_vlach_price">420 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="mesana salta2.png" width="400" alt="Mixed Salad for 1 Person">
+        <h1 data-i18n="salad_mixed_name">Мешана салата за 1 лице</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_mixed_ing">(домат, краставица, морков, марула, зелка, цвекло, маслинки)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_mixed_price">100 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="patlidzan salata.png" width="400" alt="Tomato Salad">
+        <h1 data-i18n="salad_tomato_name">Домат салата</h1>
+        <p id="cena" data-i18n="salad_tomato_price">80 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="merak salata.png" width="400" alt="Merak Salad">
+        <h1 data-i18n="salad_merak_name">Мерак салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_merak_ing">(печена пиперка, домат, кромид, лук, прас, магданос)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_merak_price">280 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="vitaminska.png" width="400" alt="Vitamin Salad">
+        <h1 data-i18n="salad_vitamin_name">Витаминска салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_vitamin_ing">(морков, цвекло, зелка, јаболка, сончоглед, сусам)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_vitamin_price">200 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="kapreze.png" width="400" alt="Caprese Salad">
+        <h1 data-i18n="salad_caprese_name">Капрезе салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_caprese_ing">(моцарела, домат, песто сос)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_caprese_price">330 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="zelka.png" width="400" alt="Cabbage Salad">
+        <h1 data-i18n="salad_cabbage_name">Зелка салата</h1>
+        <p id="cena" data-i18n="salad_cabbage_price">80 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="kompir salata.png" width="400" alt="Potato Salad">
+        <h1 data-i18n="salad_potato_name">Компир салата</h1>
+        <p id="cena" data-i18n="salad_potato_price">100 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="tarator.png" width="400" alt="Tarator Salad">
+        <h1 data-i18n="salad_tarator_name">Таратор салата</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_tarator_ing">(млечна павлака, краставица, мелени ореви)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_tarator_price">160 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="krastavica.png" width="400" alt="Cucumber Salad">
+        <h1 data-i18n="salad_cucumber_name">Краставица салата</h1>
+        <p id="cena" data-i18n="salad_cucumber_price">80 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="tursija.png" width="400" alt="Pickles">
+        <h1 data-i18n="salad_pickles_name">Туршија</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="salad_pickles_ing">(кисела зелка, морков, домат, пиперка, карфиол)</li>
+        </ul>
+        <p id="cena" data-i18n="salad_pickles_price">80 ден.</p>
+    </ul>
+</div>
 
 <script src="script1.js" defer></script>
 </body>

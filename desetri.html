@@ -1,15 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="mk">
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
-    <script src="script.js" defer></script>
     <meta charset="UTF-8">
-    <title>Десерти</title>
+    <title data-i18n="desserts_page_title">Десерти</title>
 </head>
 <body>
 
-    
 <nav class="navbar">
 
     <div class="logo">
@@ -37,70 +35,63 @@
             <span id="themeIcon">☀️</span>
             <span id="themeText">Light Mode</span>
         </button>
+
+        <select id="languageSelect" onchange="setLanguage(this.value)">
+            <option value="mk">Македонски</option>
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+        </select>
+
     </div>
 
-</nav> 
+</nav>
 
-<h1 id="naslov">Десерти</h1>
+<h1 id="naslov" data-i18n="desserts_heading">Десерти</h1>
 
 <div class="kocka">
     <ul>
-        
-    
-    <img src="palacinka so med.jpg" alt="Палачинка со Мед и ореси" width="400">
-    <h1>Палачинка со мармалад</h1>
-    <p id="cena">Цена: 150 ден.</p>
-    
+        <img src="palacinka so med.jpg" alt="Палачинка со мармалад" width="400">
+        <h1 data-i18n="desserts_jam_pancake_name">Палачинка со мармалад</h1>
+        <p id="cena" data-i18n="desserts_jam_pancake_price">Цена: 150 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-
-    
-    <img src="toploladno.jpg" alt="Топло ладно" width="400">
-    <h1>Топло ладно</h1>
-    <p id="cena">Цена: 250 ден.</p>
-    
+        <img src="toploladno.jpg" alt="Топло ладно" width="400">
+        <h1 data-i18n="desserts_toploladno_name">Топло ладно</h1>
+        <p id="cena" data-i18n="desserts_toploladno_price">Цена: 250 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-
-    
-    <img src="palacinka so nutela.jpg"  width="400">
-    <h1>Палачинка со нутела</h1>
-    <p id="cena">Цена: 150 ден.</p>
-    
+        <img src="palacinka so nutela.jpg" alt="Палачинка со нутела" width="400">
+        <h1 data-i18n="desserts_nutella_pancake_name">Палачинка со нутела</h1>
+        <p id="cena" data-i18n="desserts_nutella_pancake_price">Цена: 150 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
-     <ul>
-
-    
-    <img src="palacinka_so_med.png"  width="400">
-    <h1>Палачинка со Мед и ореси</h1>
-    <p id="cena">Цена: 120 ден.</p>
-    
-    
+<div class="kocka">
+    <ul>
+        <img src="palacinka_so_med.png" alt="Палачинка со Мед и ореси" width="400">
+        <h1 data-i18n="desserts_honey_walnut_pancake_name">Палачинка со Мед и ореси</h1>
+        <p id="cena" data-i18n="desserts_honey_walnut_pancake_price">Цена: 120 ден.</p>
     </ul>
 </div>
 
 <div id="container">
 <div class="container2">
-    
     <ul>
-        <li id="skara"><span class="item-name">Палачинка со крем <span id="zacena">100 ден </span></span> </li>
-        <li id="skara"><span class="item-name">Сладолед <span id="zacena">50 ден </span></span></li>
-        <li id="skara"><span class="item-name">Слатко од смокви <span id="zacena">40 ден </span></span></li>
-        <li id="skara"><span class="item-name">Слатко од тикви <span id="zacena">40 ден </span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="desserts_cream_pancake_name">Палачинка со крем</span> <span id="zacena" data-i18n="desserts_cream_pancake_price">100 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="desserts_ice_cream_name">Сладолед</span> <span id="zacena" data-i18n="desserts_ice_cream_price">50 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="desserts_fig_jam_name">Слатко од смокви</span> <span id="zacena" data-i18n="desserts_fig_jam_price">40 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="desserts_pumpkin_jam_name">Слатко од тикви</span> <span id="zacena" data-i18n="desserts_pumpkin_jam_price">40 ден</span></span></li>
+    </ul>
     <hr>
-        
 </div>
 </div>
+
 <script src="script1.js" defer></script>
 </body>
 </html>
-    

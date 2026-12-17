@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html>
- <head>
+<html lang="mk">
+<head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Јадења по порачка </title>
- </head>
- <body>
+    <title data-i18n="mto_page_title">Јадења по порачка</title>
+</head>
+<body>
 
-     
 <nav class="navbar">
 
     <div class="logo">
@@ -36,187 +35,150 @@
             <span id="themeIcon">☀️</span>
             <span id="themeText">Light Mode</span>
         </button>
+
+        <select id="languageSelect" onchange="setLanguage(this.value)">
+            <option value="mk">Македонски</option>
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+        </select>
+
     </div>
 
 </nav>
-    
 
- 
- <h1 id="naslov">Јадења по порачка</h1>
- 
- <div class="kocka">
-     <ul>
-    
-         <br>
-        <img src="selsko meso vo grne.jpg"  width="400">
-        <h1>Селско месо во грне 1кг</h1>
-        <h3 id="sostojki">Состојки</h3>
+<h1 id="naslov" data-i18n="mto_heading">Јадења по порачка</h1>
+
+<div class="kocka">
     <ul>
-        <li>(свинско месо, печурки, кромид, домат, пиперка, лук, магданос) </li>
-    </ul>
-
-        <p id="cena">Цена: 1100 ден.</p>
-        
-    
-
-    </ul>
-    </div>
-
-    <div class="kocka">
-        <ul>
-    
         <br>
-        <img src="mesana_tava.png"  width="400">
-        <h1>Мешана селска тава мерал 1кг</h1>
-        <h3 id="sostojki">Состојки</h3>
+        <img src="selsko meso vo grne.jpg" width="400" alt="Village Meat in Clay Pot 1kg">
+        <h1 data-i18n="mto_selsko_grne_name">Селско месо во грне 1кг</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="mto_selsko_grne_ing">(свинско месо, печурки, кромид, домат, пиперка, лук, магданос)</li>
+        </ul>
+        <p id="cena" data-i18n="mto_selsko_grne_price">Цена: 1100 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
     <ul>
-        <li>(свинско месо, пилешко месо, печурки, кашкавал, кромид, домат, пиперка, лук, магданос) </li>
-    </ul>
-
-        <p id="cena">Цена: 950 ден.</p>
-        
-
-    </ul>
-    </div>
-
-     <div class="kocka">
-        <ul>
-            
         <br>
-        <img src="klisi.png"  width="400">
-        <h1>Клиси во тава 1кг</h1>
-        <p id="cena">Цена: 850 ден.</p>
-        
-
+        <img src="mesana_tava.png" width="400" alt="Mixed Village Pan Merak 1kg">
+        <h1 data-i18n="mto_mesana_tava_name">Мешана селска тава мерал 1кг</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="mto_mesana_tava_ing">(свинско месо, пилешко месо, печурки, кашкавал, кромид, домат, пиперка, лук, магданос)</li>
         </ul>
-    </div>
+        <p id="cena" data-i18n="mto_mesana_tava_price">Цена: 950 ден.</p>
+    </ul>
+</div>
 
-    <div class="kocka">
-        <ul>
-    
-        <br>
-        <img src="svinsko pecenje vo sos od pecurki.png"  width="400">
-        <h1>Свинско печење во сос од печурки</h1>
-        <h3 id="sostojki">Состојки</h3>
+<div class="kocka">
     <ul>
-        <li>(свинско месо, сос од печурки) </li>
+        <br>
+        <img src="klisi.png" width="400" alt="Klisi in Pan 1kg">
+        <h1 data-i18n="mto_klisi_name">Клиси во тава 1кг</h1>
+        <p id="cena" data-i18n="mto_klisi_price">Цена: 850 ден.</p>
     </ul>
+</div>
 
-        <p id="cena">Цена: 380 ден.</p>
-        
-
-    </ul>
-    </div>
-
-    <div class="kocka">
-        <ul>
-            
-        <br>
-        <img src="biftek.png"  width="400">
-        <h1>Бифтек</h1>
-        <p id="cena">Цена: 650 ден.</p>
-        
-
-        </ul>
-    </div>
-
-
-    <div class="kocka">
-        <ul>
-            
-        <br>
-        <img src="rebro vo furna.png"  width="400">
-        <h1>Ребро во фурна 1кг</h1>
-        <p id="cena">Цена: 900 ден.</p>
-        
-
-        </ul>
-    </div>
-
-    <div class="kocka">
-        <ul>
-    
-        <br>
-        <img src="svinski_kotleti.png"  width="400">
-        <h1>Свински котлети во сос</h1>
-         <h3 id="sostojki">Состојки</h3>
+<div class="kocka">
     <ul>
-        <li>(свинско месо, сос) </li>
-    </ul>
-        <p id="cena">Цена: 300 ден.</p>
-        
-
-    </ul>
-    </div>
-
-    <div class="kocka">
-        <ul>
-    
         <br>
-        <img src="polnet_stek.png"  width="400">
-        <h1>Полнет пилешки стек</h1>
-         <h3 id="sostojki">Состојки</h3>
+        <img src="svinsko pecenje vo sos od pecurki.png" width="400" alt="Roast Pork in Mushroom Sauce">
+        <h1 data-i18n="mto_pork_mushroom_name">Свинско печење во сос од печурки</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="mto_pork_mushroom_ing">(свинско месо, сос од печурки)</li>
+        </ul>
+        <p id="cena" data-i18n="mto_pork_mushroom_price">Цена: 380 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
     <ul>
-        <li>(кашкавал ) </li>
-    </ul>
-        <p id="cena">Цена: 350 ден.</p>
-        
-        
-    </ul>
-    </div>
-    
-
-    <div class="kocka">
-        <ul>
-    
         <br>
-        <img src="pilesko_vo_kari.png"  width="400">
-        <h1>Пилешко бело месо во кари сос</h1>
-        <p id="cena">Цена: 300 ден.</p>
-    
-        
+        <img src="biftek.png" width="400" alt="Beefsteak">
+        <h1 data-i18n="mto_beefsteak_name">Бифтек</h1>
+        <p id="cena" data-i18n="mto_beefsteak_price">Цена: 650 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="rebro vo furna.png" width="400" alt="Oven-Baked Ribs 1kg">
+        <h1 data-i18n="mto_ribs_oven_name">Ребро во фурна 1кг</h1>
+        <p id="cena" data-i18n="mto_ribs_oven_price">Цена: 900 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="svinski_kotleti.png" width="400" alt="Pork Chops in Sauce">
+        <h1 data-i18n="mto_pork_chops_name">Свински котлети во сос</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
+        <ul>
+            <li data-i18n="mto_pork_chops_ing">(свинско месо, сос)</li>
         </ul>
-    </div>
-    
-
-    <div class="kocka">
-        <ul>
-            
-        <br>
-        <img src="pilesko_vo_sos_od_kikiritki.png"  width="400">
-        <h1>Пилешко бело месо во сос од кикиритки</h1>
-        <p id="cena">Цена: 300 ден.</p>
-        
-
+        <p id="cena" data-i18n="mto_pork_chops_price">Цена: 300 ден.</p>
     </ul>
-    </div>
+</div>
 
-    <div class="kocka">
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="polnet_stek.png" width="400" alt="Stuffed Chicken Steak">
+        <h1 data-i18n="mto_stuffed_chicken_name">Полнет пилешки стек</h1>
+        <h3 id="sostojki" data-i18n="ingredients_label">Состојки</h3>
         <ul>
-    
-        <br>
-        <br>
-        <img src="pilesko_vo_bel_sos.png"  width="400">
-        <h1>Пилешко бело месо во бел сос</h1>
-        <p id="cena">Цена: 300 ден.</p>
-        
-
+            <li data-i18n="mto_stuffed_chicken_ing">(кашкавал)</li>
         </ul>
-    </div>
+        <p id="cena" data-i18n="mto_stuffed_chicken_price">Цена: 350 ден.</p>
+    </ul>
+</div>
 
-    <div id="container">
-    <div class="container2">
-       <hr>
-       <ul>
-           <li id="skara"><span class="item-name">Селско месо со праз 1кг <span id="zacena">850 ден </span></span> </li>
-           <li id="skara"><span class="item-name">Виенска шницла <span id="zacena">240 ден </span></span></li>
-       </ul>
-       <hr>
-   
-   
-   
-    </div>
-    </div>
-    <script src="script1.js" defer></script>
- </body>
- </html>
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="pilesko_vo_kari.png" width="400" alt="Chicken Breast in Curry Sauce">
+        <h1 data-i18n="mto_chicken_curry_name">Пилешко бело месо во кари сос</h1>
+        <p id="cena" data-i18n="mto_chicken_curry_price">Цена: 300 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="pilesko_vo_sos_od_kikiritki.png" width="400" alt="Chicken Breast in Peanut Sauce">
+        <h1 data-i18n="mto_chicken_peanut_name">Пилешко бело месо во сос од кикиритки</h1>
+        <p id="cena" data-i18n="mto_chicken_peanut_price">Цена: 300 ден.</p>
+    </ul>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <br>
+        <img src="pilesko_vo_bel_sos.png" width="400" alt="Chicken Breast in White Sauce">
+        <h1 data-i18n="mto_chicken_white_sauce_name">Пилешко бело месо во бел сос</h1>
+        <p id="cena" data-i18n="mto_chicken_white_sauce_price">Цена: 300 ден.</p>
+    </ul>
+</div>
+
+<div id="container">
+<div class="container2">
+    <hr>
+    <ul>
+        <li id="skara"><span class="item-name"><span data-i18n="mto_selsko_leek_name">Селско месо со праз 1кг</span> <span id="zacena" data-i18n="mto_selsko_leek_price">850 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="mto_wiener_schnitzel_name">Виенска шницла</span> <span id="zacena" data-i18n="mto_wiener_schnitzel_price">240 ден</span></span></li>
+    </ul>
+    <hr>
+</div>
+</div>
+
+<script src="script1.js" defer></script>
+</body>
+</html>

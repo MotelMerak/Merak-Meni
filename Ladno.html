@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html>
- <head>
+<html lang="mk">
+<head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Ладно пред јадење </title>
- </head>
- <body>
+    <title data-i18n="cold_app_page_title">Ладно пред јадење</title>
+</head>
+<body>
 
-    
 <nav class="navbar">
 
     <div class="logo">
@@ -36,60 +35,60 @@
             <span id="themeIcon">☀️</span>
             <span id="themeText">Light Mode</span>
         </button>
+
+        <select id="languageSelect" onchange="setLanguage(this.value)">
+            <option value="mk">Македонски</option>
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+        </select>
+
     </div>
 
-</nav> 
-    
-<h1 id="naslov">Ладно пред јадење</h1>
+</nav>
+
+<h1 id="naslov" data-i18n="cold_app_heading">Ладно пред јадење</h1>
 
 <div class="kocka">
     <ul>
-        
         <br>
         <img src="ovco sirenje.png" alt="Овчо сирење" width="400">
-        <h1>Овчо сирење</h1>
-        <p id="cena">Цена: 130 ден.</p>
+        <h1 data-i18n="cold_app_sheep_cheese_name">Овчо сирење</h1>
+        <p id="cena" data-i18n="cold_app_sheep_cheese_price">Цена: 130 ден.</p>
         <hr>
-    
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="ladna_daska1.png" width="400">
-    <h1>Ладна даска мерак</h1>
-    <p id="cena">Цена: 1100 ден.</p>
-    <hr>
-    
+        <br>
+        <img src="ladna_daska1.png" alt="Ладна даска мерак" width="400">
+        <h1 data-i18n="cold_app_cold_board_name">Ладна даска мерак</h1>
+        <p id="cena" data-i18n="cold_app_cold_board_price">Цена: 1100 ден.</p>
+        <hr>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-        
-    <br>
-    <img src="ajvar.png" width="400">
-    <h1>Ајвар</h1>
-    <p id="cena">Цена: 120 ден.</p>
-    <hr>
-    
+        <br>
+        <img src="ajvar.png" alt="Ајвар" width="400">
+        <h1 data-i18n="cold_app_ajvar_name">Ајвар</h1>
+        <p id="cena" data-i18n="cold_app_ajvar_price">Цена: 120 ден.</p>
+        <hr>
     </ul>
- </div>
+</div>
 
-
- <div id="container">
- <div class="container2">
+<div id="container">
+<div class="container2">
     <hr>
     <ul>
-        <li id="skara"><span class="item-name">Кашкавал <span id="zacena">120 ден </span></span></li>
-        <li id="skara"><span class="item-name">Павлака со пиперка <span id="zacena">100 ден </span></span></li>
-    <hr>
+        <li id="skara"><span class="item-name"><span data-i18n="cold_app_kaskaval_name">Кашкавал</span> <span id="zacena" data-i18n="cold_app_kaskaval_price">120 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="cold_app_sour_cream_pepper_name">Павлака со пиперка</span> <span id="zacena" data-i18n="cold_app_sour_cream_pepper_price">100 ден</span></span></li>
     </ul>
- </div>
- </div>
+    <hr>
+</div>
+</div>
 
- <script src="script1.js" defer></script>
- </body>
+<script src="script1.js" defer></script>
+</body>
 </html>

@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html>
- <head>
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="mk">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="vodastyl.css">
     <meta charset="UTF-8">
-    <title>Додатоци </title>
- </head>
- <body>
+    <title data-i18n="sides_page_title">Додатоци</title>
+</head>
+<body>
 
-    
 <nav class="navbar">
 
     <div class="logo">
@@ -36,99 +35,87 @@
             <span id="themeIcon">☀️</span>
             <span id="themeText">Light Mode</span>
         </button>
+
+        <select id="languageSelect" onchange="setLanguage(this.value)">
+            <option value="mk">Македонски</option>
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+        </select>
+
     </div>
 
-</nav>  
-    
+</nav>
 
- <h1 id="naslov">Додатоци</h1>
- 
- <div class="kocka">
-    <ul>
-    
-    <br>
-    <img src="leb.png"  width="400">
-    <h2>Лебче</h2>
-    <p id="cena">40 ден.</p>
-    
-    
-    </ul>
- </div>
+<h1 id="naslov" data-i18n="sides_heading">Додатоци</h1>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="naforna.png"  width="400">
-    <h2>Нафорна</h2>
-    <p id="cena">100 ден.</p>
-    
-    
+        <br>
+        <img src="leb.png" alt="Лебче" width="400">
+        <h2 data-i18n="sides_bread_name">Лебче</h2>
+        <p id="cena" data-i18n="sides_bread_price">40 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="piperki.png"  width="400">
-    <h2>Благи Пиперки</h2>
-    <p id="cena">30 ден.</p>
-    
-    
+        <br>
+        <img src="naforna.png" alt="Нафорна" width="400">
+        <h2 data-i18n="sides_naforna_name">Нафорна</h2>
+        <p id="cena" data-i18n="sides_naforna_price">100 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="luti_piperki.png"  width="400">
-    <h2>Лути Пиперки</h2>
-    <p id="cena">30 ден.</p>
-    
-    
+        <br>
+        <img src="piperki.png" alt="Благи Пиперки" width="400">
+        <h2 data-i18n="sides_sweet_peppers_name">Благи Пиперки</h2>
+        <p id="cena" data-i18n="sides_sweet_peppers_price">30 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="pomfrit.png"  width="400">
-    <h2>Помфрит</h2>
-    <p id="cena">100 ден.</p>
-    
-    
+        <br>
+        <img src="luti_piperki.png" alt="Лути Пиперки" width="400">
+        <h2 data-i18n="sides_hot_peppers_name">Лути Пиперки</h2>
+        <p id="cena" data-i18n="sides_hot_peppers_price">30 ден.</p>
     </ul>
- </div>
+</div>
 
- <div class="kocka">
+<div class="kocka">
     <ul>
-    
-    <br>
-    <img src="pomfrit_so_sirenje.png"  width="400">
-    <h2>Помфрит со сирење</h2>
-    <p id="cena">120 ден.</p>
-    
-    
+        <br>
+        <img src="pomfrit.png" alt="Помфрит" width="400">
+        <h2 data-i18n="sides_fries_name">Помфрит</h2>
+        <p id="cena" data-i18n="sides_fries_price">100 ден.</p>
     </ul>
- </div>
+</div>
+
+<div class="kocka">
+    <ul>
+        <br>
+        <img src="pomfrit_so_sirenje.png" alt="Помфрит со сирење" width="400">
+        <h2 data-i18n="sides_cheese_fries_name">Помфрит со сирење</h2>
+        <p id="cena" data-i18n="sides_cheese_fries_price">120 ден.</p>
+    </ul>
+</div>
 
 <div id="container">
 <div class="container2">
     <hr>
     <ul>
-        <li id="skara"><span class="item-name">Пекарски компир <span id="zacena">120 ден </span></span> </li>
-        <li id="skara"><span class="item-name">Гарнир <span id="zacena">50 ден </span></span></li>
-        <li id="skara"><span class="item-name">Кајмак кугла <span id="zacena">50 ден </span></span></li>
-        <li id="skara"><span class="item-name">Кугла павлака <span id="zacena">30 ден </span></span></li>
-        <li id="skara"><span class="item-name">Млечна кугла <span id="zacena">40 ден </span></span></li>
-        <li id="skara"><span class="item-name">Динстан ориз <span id="zacena">30 ден </span></span></li>
-        <li id="skara"><span class="item-name">Биен компир кугла <span id="zacena">30 ден </span></span></li>
-        <li id="skara"><span class="item-name">Балканска мешавина <span id="zacena">40 ден </span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_baked_potato_name">Пекарски компир</span> <span id="zacena" data-i18n="sides_baked_potato_price">120 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_garnish_name">Гарнир</span> <span id="zacena" data-i18n="sides_garnish_price">50 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_kajmak_scoop_name">Кајмак кугла</span> <span id="zacena" data-i18n="sides_kajmak_scoop_price">50 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_sour_cream_scoop_name">Кугла павлака</span> <span id="zacena" data-i18n="sides_sour_cream_scoop_price">30 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_milk_scoop_name">Млечна кугла</span> <span id="zacena" data-i18n="sides_milk_scoop_price">40 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_steamed_rice_name">Динстан ориз</span> <span id="zacena" data-i18n="sides_steamed_rice_price">30 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_mashed_potato_scoop_name">Биен компир кугла</span> <span id="zacena" data-i18n="sides_mashed_potato_scoop_price">30 ден</span></span></li>
+        <li id="skara"><span class="item-name"><span data-i18n="sides_balkan_mix_name">Балканска мешавина</span> <span id="zacena" data-i18n="sides_balkan_mix_price">40 ден</span></span></li>
+    </ul>
     <hr>
-        
 </div>
 </div>
 
