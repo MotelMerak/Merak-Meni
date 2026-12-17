@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Meni - Motel Merak</title>
+    <title data-i18n="drinks_page_title">Meni - Motel Merak</title>
 
     <link rel="stylesheet" href="styl.css">
 </head>
@@ -38,20 +38,24 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
-        </div>
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
     </nav>
 
 
     <!-- PAGE TITLE -->
 
-    <h1><span>Пијалоци</span></h1>
+    <h1><span data-i18n="drinks_heading">Пијалоци</span></h1>
 
 
     <!-- MENU CATEGORIES -->
@@ -60,7 +64,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="bezalkoholni.html">Безалкохолни пијалоци</a></b>
+                <b><a href="bezalkoholni.html"  data-i18n="soft_drinks">Безалкохолни пијалоци</a></b>
             </p>
             <a href="bezalkoholni.html">
                 <img src="glavno bez.png" alt="Безалкохолни пијалоци">
@@ -70,7 +74,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="topli pijaloci.html">Топли пијалоци</a></b>
+                <b><a href="topli pijaloci.html" data-i18n="hot_drinks">Топли пијалоци</a></b>
             </p>
             <a href="topli pijaloci.html">
                 <img src="topli pijaloci.png" alt="Топли пијалоци">
@@ -80,7 +84,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="pivo.html">Пиво</a></b>
+                <b><a href="pivo.html" data-i18n="beer">Пиво</a></b>
             </p>
             <a href="pivo.html">
                 <img src="glavno pivo.png" alt="Пиво">
@@ -90,7 +94,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="vino.html">Вино</a></b>
+                <b><a href="vino.html" data-i18n="wine">Вино</a></b>
             </p>
             <a href="vino.html">
                 <img src="glavno vino.png" alt="Вино">
@@ -100,7 +104,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="rakii.html">Жестоки пијалоци</a></b>
+                <b><a href="rakii.html" data-i18n="spirits">Жестоки пијалоци</a></b>
             </p>
             <a href="rakii.html">
                 <img src="glavna rakija.png" alt="Жестоки пијалоци">

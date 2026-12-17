@@ -1,14 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="mk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Жестоки пијалоци - Motel Merak</title>
+    <title data-i18n="spirits_page_title">Жестоки пијалоци - Motel Merak</title>
     <link rel="stylesheet" href="styl1.css">
 </head>
 <body>
 
-      
     <nav class="navbar">
 
         <div class="logo">
@@ -32,86 +31,91 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
-            </button>
-        </div>
 
     </nav>
 
 <div id="container1">
-<h1>Жестоки пијалоци</h1>
+<h1 data-i18n="spirits_heading">Жестоки пијалоци</h1>
 <div class="container2">
 <ul>
         
     <br>
         <hr>
-        <h2>Ракии</h2>
-        <li><span class="item-name">Жолта лозова 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Бовин класик 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Трифун премиум 0.05Л <span id="zacena">120 ден </span></span></li>
-        <li class="special"><span class="item-name">Жолта дуња 0.05Л <span id="zacena">130 ден </span></span></li>
-        <li><span class="item-name">Бела дуња 0.05Л <span id="zacena">130 ден </span></span></li>
-        <li><span class="item-name">Ракија од слива 0.05Л <span id="zacena">130 ден </span></span></li>
-        <li><span class="item-name">Жолта 0.2л <span id="zacena">350 ден </span></span></li>
-        <li><span class="item-name">Ракија од круша 0.05Л <span id="zacena">130 ден </span></span></li>
-        <li><span class="item-name">Ракија од кајсија 0.05Л <span id="zacena">130 ден </span></span></li>
-        <li><span class="item-name">Ракија Вилјамовка 0.05Л <span id="zacena">100 ден </span></span></li>
+        <h2 data-i18n="cat_rakija">Ракии</h2>
+        <li><span class="item-name"><span data-i18n="rakija_zolta_lozova">Жолта лозова 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_bovin_classic">Бовин класик 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_trifun_premium">Трифун премиум 0.05Л</span> <span id="zacena" data-i18n="price_120">120 ден</span></span></li>
+        <li class="special"><span class="item-name"><span data-i18n="rakija_zolta_dunja">Жолта дуња 0.05Л</span> <span id="zacena" data-i18n="price_130">130 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_bela_dunja">Бела дуња 0.05Л</span> <span id="zacena" data-i18n="price_130">130 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_sliva">Ракија од слива 0.05Л</span> <span id="zacena" data-i18n="price_130">130 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_zolta_02">Жолта 0.2Л</span> <span id="zacena" data-i18n="price_350">350 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_krusa">Ракија од круша 0.05Л</span> <span id="zacena" data-i18n="price_130">130 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_kajsija">Ракија од кајсија 0.05Л</span> <span id="zacena" data-i18n="price_130">130 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rakija_viljamovka">Ракија Вилјамовка 0.05Л</span> <span id="zacena" data-i18n="price_100">100 ден</span></span></li>
         <hr>
         <br>
-        <h2>Анасонови жестоки пијалоци</h2>
-        <li><span class="item-name">Узо цантали 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Узо пломари 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Узо пломари 0.2Л <span id="zacena">420 ден </span></span></li>
-        <li><span class="item-name">Мастика 0.05Л <span id="zacena">80 ден </span></span></li>
+        <h2 data-i18n="cat_anise">Анасонови жестоки пијалоци</h2>
+        <li><span class="item-name"><span data-i18n="ouzo_tsantali">Узо цантали 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="ouzo_plomari_005">Узо пломари 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="ouzo_plomari_02">Узо пломари 0.2Л</span> <span id="zacena" data-i18n="price_420">420 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="mastika">Мастика 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
         <hr>
-         <h2>Други жестоки пијалоци</h2>
-        <li><span class="item-name">Коњак бадел 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Шток 0.05Л <span id="zacena">90 ден </span></span></li>
-        <li><span class="item-name">Шток крем 0.05Л <span id="zacena">90 ден </span></span></li>
-        <li><span class="item-name">Водка вигор 0.05Л <span id="zacena">70 ден </span></span></li>
-        <li><span class="item-name">Водка смирнов 0.05Л <span id="zacena">90 ден </span></span></li>
-        <li><span class="item-name">Водка филандија 0.05Л <span id="zacena">100 ден </span></span></li>
-        <li><span class="item-name">Водка руски стандард 0.05Л <span id="zacena">100 ден </span></span></li>
-        <li><span class="item-name">Џин сах 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Pink Џин сах 0.05Л <span id="zacena">70 ден </span></span></li>
-        <li><span class="item-name">Бомбај џин 0.05Л <span id="zacena">200 ден </span></span></li>
-        <li><span class="item-name">Вињак 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Мента 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Текила 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Мартини 0.05Л <span id="zacena">90 ден </span></span></li>
-        <li><span class="item-name">Рум 0.05Л <span id="zacena">70 ден </span></span></li>
+        <h2 data-i18n="cat_other_spirits">Други жестоки пијалоци</h2>
+        <li><span class="item-name"><span data-i18n="cognac_badel">Коњак бадел 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="stock">Шток 0.05Л</span> <span id="zacena" data-i18n="price_90">90 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="stock_crema">Шток крем 0.05Л</span> <span id="zacena" data-i18n="price_90">90 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="vodka_vigor">Водка вигор 0.05Л</span> <span id="zacena" data-i18n="price_70">70 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="vodka_smirnoff">Водка смирнов 0.05Л</span> <span id="zacena" data-i18n="price_90">90 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="vodka_finlandia">Водка филандија 0.05Л</span> <span id="zacena" data-i18n="price_100">100 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="vodka_russian_standard">Водка руски стандард 0.05Л</span> <span id="zacena" data-i18n="price_100">100 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="gin_sax">Џин сах 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="pink_gin_sax">Pink Џин сах 0.05Л</span> <span id="zacena" data-i18n="price_70">70 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="bombay_gin">Бомбај џин 0.05Л</span> <span id="zacena" data-i18n="price_200">200 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="vinjak">Вињак 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="menta">Мента 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="tequila">Текила 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="martini">Мартини 0.05Л</span> <span id="zacena" data-i18n="price_90">90 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="rum">Рум 0.05Л</span> <span id="zacena" data-i18n="price_70">70 ден</span></span></li>
         <hr>
-        <h2>Виски</h2>
-        <li><span class="item-name">Џони Вокер 0.05Л <span id="zacena">120 ден </span></span></li>
-        <li><span class="item-name">Балантајнс 0.05Л <span id="zacena">120 ден </span></span></li>
-        <li><span class="item-name">Џејмисон 0.05Л <span id="zacena">160 ден </span></span></li>
-        <li><span class="item-name">Чивас регал 0.05Л <span id="zacena">200 ден </span></span></li>
-        <li><span class="item-name">Џим Бим 0.05Л <span id="zacena">150 ден </span></span></li>
-        <li><span class="item-name">Тичерс 0.05Л <span id="zacena">150 ден </span></span></li>
-        <li><span class="item-name">Грантс 0.05Л <span id="zacena">100 ден </span></span></li>
-        <li><span class="item-name">Туламур 0.05Л <span id="zacena">200 ден </span></span></li>
-        <li><span class="item-name">Ј & Б 0.05Л <span id="zacena">150 ден </span></span></li>
-        <li><span class="item-name">Џек даниелс 0.05Л <span id="zacena">150 ден </span></span></li>
-        <li><span class="item-name">Џек даниелс hony 0.05Л <span id="zacena">150 ден </span></span></li>
-        <li><span class="item-name">Џенталмен џек 0.05Л <span id="zacena">200 ден </span></span></li>
-        <li><span class="item-name">Гленфидих 12 год. 0.05Л <span id="zacena">250 ден </span></span></li>
-        <li><span class="item-name">Гленфидих 15 год. 0.05Л <span id="zacena">350 ден </span></span></li>
-        <li><span class="item-name">Гленфидих 18 год. 0.05Л <span id="zacena">450 ден </span></span></li>
+        <h2 data-i18n="cat_whiskey">Виски</h2>
+        <li><span class="item-name"><span data-i18n="johnnie_walker">Џони Вокер 0.05Л</span> <span id="zacena" data-i18n="price_120">120 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="ballantines">Балантајнс 0.05Л</span> <span id="zacena" data-i18n="price_120">120 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="jameson">Џејмисон 0.05Л</span> <span id="zacena" data-i18n="price_160">160 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="chivas_regal">Чивас регал 0.05Л</span> <span id="zacena" data-i18n="price_200">200 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="jim_beam">Џим Бим 0.05Л</span> <span id="zacena" data-i18n="price_150">150 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="teachers">Тичерс 0.05Л</span> <span id="zacena" data-i18n="price_150">150 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="grants">Грантс 0.05Л</span> <span id="zacena" data-i18n="price_100">100 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="tullamore">Туламур 0.05Л</span> <span id="zacena" data-i18n="price_200">200 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="jb">Ј &amp; Б 0.05Л</span> <span id="zacena" data-i18n="price_150">150 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="jack_daniels">Џек даниелс 0.05Л</span> <span id="zacena" data-i18n="price_150">150 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="jack_daniels_honey">Џек даниелс honey 0.05Л</span> <span id="zacena" data-i18n="price_150">150 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="gentleman_jack">Џенталмен џек 0.05Л</span> <span id="zacena" data-i18n="price_200">200 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="glenfiddich_12">Гленфидих 12 год. 0.05Л</span> <span id="zacena" data-i18n="price_250">250 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="glenfiddich_15">Гленфидих 15 год. 0.05Л</span> <span id="zacena" data-i18n="price_350">350 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="glenfiddich_18">Гленфидих 18 год. 0.05Л</span> <span id="zacena" data-i18n="price_450">450 ден</span></span></li>
         <hr>
-        <h2>Ликер</h2>
-        <li><span class="item-name">Кампари 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Ликер јагода 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Ликер кокос 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Ликер банана.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Малибу 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Ликер чоколада 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Јегермајстер 0.05Л <span id="zacena">100 ден </span></span></li>
-        <li><span class="item-name">Ликери монин 0.05Л <span id="zacena">80 ден </span></span></li>
-        <li><span class="item-name">Пелинковец 0.05Л <span id="zacena">80 ден </span></span></li>
+        <h2 data-i18n="cat_liqueur">Ликер</h2>
+        <li><span class="item-name"><span data-i18n="campari">Кампари 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="liqueur_strawberry">Ликер јагода 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="liqueur_coconut">Ликер кокос 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="liqueur_banana">Ликер банана 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="malibu">Малибу 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="liqueur_chocolate">Ликер чоколада 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="jagermeister">Јегермајстер 0.05Л</span> <span id="zacena" data-i18n="price_100">100 ден</span></span></li>
+        <li><span class="item-name"><span data-i18n="monin_liqueurs">Ликери монин 0.05Л</span> <span id="zacena" data-i18n="price_80">80 ден</span></span></li>
+
         <hr>
         
     
@@ -122,3 +126,4 @@
 <script src="script1.js" defer></script>
 </body>
 </html>
+

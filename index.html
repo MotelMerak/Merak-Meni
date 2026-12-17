@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Meni - Motel Merak</title>
+    <title data-i18n="page_title" >Meni - Motel Merak</title>
 
     <link rel="stylesheet" href="styl.css">
 </head>
@@ -38,20 +38,28 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+<button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
+   <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
         </div>
+
+
+
+</div>
 
     </nav>
 
 
     <!-- PAGE TITLE -->
 
-    <h1><span>Мени</span></h1>
+    <h1><span data-i18n="menu_heading">Мени</span></h1>
 
 
     <!-- MENU CATEGORIES -->
@@ -60,7 +68,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="bezalkoholni.html">Пијалоци</a></b>
+                <b><a href="pijaloci.html" data-i18n="drinks">Пијалоци</a></b>
             </p>
             <a href="pijaloci.html">
                 <img src="glavno bez.png" alt="Безалкохолни пијалоци">
@@ -69,7 +77,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="jadenje po poracka.html">Храна</a></b>
+                <b><a href="hrana.html" data-i18n="food">Храна</a></b>
             </p>
             <a href="hrana.html">
                 <img src="glavno jadenje.png" alt="Јадења по порачка">

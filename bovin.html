@@ -1,260 +1,157 @@
 <!DOCTYPE html>
-<html>
+<html lang="mk">
     <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Бовин - Motel Merak</title>
-    <link rel="stylesheet" href="styl1.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title data-i18n="bovin_page_title">Бовин - Motel Merak</title>
+        <link rel="stylesheet" href="styl1.css">
     </head>
     <body>
 
-     
-    <nav class="navbar">
+        <nav class="navbar">
 
-        <div class="logo">
-            <img src="Logo Motel Merak.jpg" alt="Motel Merak Logo">
+            <div class="logo">
+                <img src="Logo Motel Merak.jpg" alt="Motel Merak Logo">
+            </div>
+
+            <div class="nav-links">
+
+                <button class="back" onclick="history.back()">
+                    <img src="arrow.png" alt="Back">
+                </button>
+
+                <a href="index.html">
+                    <img src="home.png" alt="Home">
+                </a>
+
+                <a href="contact.html">
+                    <img src="contact.png" alt="Contact">
+                </a>
+
+            </div>
+
+            <div id="mode">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
+
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
+
+        </nav>
+
+        <div id="container1">
+            <h1 data-i18n="winery_bovin">Бовин</h1>
+
+            <div class="kocka">
+                <img src="muskat_temjanika.png" width="400" alt="Мускат Темјаника">
+                <h2 id="zaime" data-i18n="bovin_muskat_temjanika">Мускат Темјаника 0.187Л / 0.75Л</h2>
+                <p id="cena" data-i18n="price_250_1200">250 / 1200 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="savinon.png" width="400" alt="Савињон бланк">
+                <h2 id="zaime" data-i18n="bovin_sauvignon_blanc">Савињон бланк 0.75Л</h2>
+                <p id="cena" data-i18n="price_1200">1200 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="sinfoni.jpg" width="400" alt="Синфони">
+                <h2 id="zaime" data-i18n="bovin_symphony">Синфони 0.75Л</h2>
+                <p id="cena" data-i18n="price_1200">1200 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="merlot.png" width="400" alt="Мерлот">
+                <h2 id="zaime" data-i18n="bovin_merlot">Мерлот 0.187Л / 0.75Л</h2>
+                <p id="cena" data-i18n="price_250_1200">250 / 1200 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="cabernet.png" width="400" alt="Кабернет савињон">
+                <h2 id="zaime" data-i18n="bovin_cabernet_sauvignon">Кабернет савињон 0.187Л / 0.75Л</h2>
+                <p id="cena" data-i18n="price_250_1200">250 / 1200 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="aleksandar.png" width="400" alt="Александар">
+                <h2 id="zaime" data-i18n="bovin_aleksandar">Александар 0.75Л</h2>
+                <p id="cena" data-i18n="price_1200">1200 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="CSS.png" width="400" alt="Кабернет савињон супериор">
+                <h2 id="zaime" data-i18n="bovin_cabernet_superior">Кабернет савињон супериор 0.75Л</h2>
+                <p id="cena" data-i18n="price_1700">1700 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="daronS.png" width="400" alt="Дарон супериор">
+                <h2 id="zaime" data-i18n="bovin_daron_superior">Дарон супериор 0.75Л</h2>
+                <p id="cena" data-i18n="price_1700">1700 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="merlotS.png" width="400" alt="Мерлот супериор">
+                <h2 id="zaime" data-i18n="bovin_merlot_superior">Мерлот супериор 0.75Л</h2>
+                <p id="cena" data-i18n="price_1700">1700 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="S_S_Superior.png" width="400" alt="Сира - Шираз супериор">
+                <h2 id="zaime" data-i18n="bovin_syrah_shiraz_superior">Сира - Шираз супериор 0.75Л</h2>
+                <p id="cena" data-i18n="price_1700">1700 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="kleopatra.png" width="400" alt="Клеопатра">
+                <h2 id="zaime" data-i18n="bovin_kleopatra">Клеопатра 0.75Л</h2>
+                <p id="cena" data-i18n="price_1900">1900 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="merlotB.png" width="400" alt="Мерлот барик">
+                <h2 id="zaime" data-i18n="bovin_merlot_barrique">Мерлот барик 0.75Л</h2>
+                <p id="cena" data-i18n="price_1900">1900 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="disan.png" width="400" alt="Дисан барик">
+                <h2 id="zaime" data-i18n="bovin_disan_barrique">Дисан барик 0.75Л</h2>
+                <p id="cena" data-i18n="price_1900">1900 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="imperator.png" width="400" alt="Император">
+                <h2 id="zaime" data-i18n="bovin_imperator">Император 0.75Л</h2>
+                <p id="cena" data-i18n="price_2800">2800 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="agupka.png" width="400" alt="А’гупка">
+                <h2 id="zaime" data-i18n="bovin_agupka">А’гупка 0.75Л</h2>
+                <p id="cena" data-i18n="price_6000">6000 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="moj_pat.png" width="400" alt="Мој пат">
+                <h2 id="zaime" data-i18n="bovin_moj_pat">Мој пат 0.75Л</h2>
+                <p id="cena" data-i18n="price_18000">18000 ден</p>
+            </div>
+
+            <div class="kocka">
+                <img src="era.png" width="400" alt="Ера">
+                <h2 id="zaime" data-i18n="bovin_era">Ера 0.75Л</h2>
+                <p id="cena" data-i18n="price_30000">30000 ден</p>
+            </div>
+
         </div>
 
-        <div class="nav-links">
-
-            <button class="back" onclick="history.back()">
-                <img src="arrow.png" alt="Back">
-            </button>
-
-            <a href="index.html">
-                <img src="home.png" alt="Home">
-            </a>
-
-            <a href="contact.html">
-                <img src="contact.png" alt="Contact">
-            </a>
-
-        </div>
-
-        <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
-
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
-        </div>
-
-    </nav>
-    
-
-<div id="container1">
-<h1></h1>
-
-<div class="kocka">
-    
-    
-    
-    <img src="muskat_temjanika.png" width="400">
-    <h2 id="zaime">Мускат Темјаника  0.187Л / 0.75Л</h2>
-    <p id="cena">250 / 1200 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="savinon.png" width="400">
-    <h2 id="zaime">Савињон бланк 0.75Л</h2>
-    <p id="cena">1200 ден</p>
-
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="sinfoni.jpg" width="400">
-    <h2 id="zaime">Синфони 0.75Л</h2>
-    <p id="cena">1200 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="merlot.png" width="400">
-    <h2 id="zaime">Мерлот 0.187Л / 0.75Л</h2>
-    <p id="cena">250 / 1200 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-   
-    
-    
-    <img src="cabernet.png" width="400">
-    <h2 id="zaime">Кабернет савињон 0.187Л / 0.75Л</h2>
-    <p id="cena">250 / 1200 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="aleksandar.png" width="400">
-    <h2 id="zaime">Александар 0.75Л</h2>
-    <p id="cena">1200 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="CSS.png" width="400">
-    <h2 id="zaime">Кабернет савињон супериор 0.75Л</h2>
-    <p id="cena">1700 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="daronS.png" width="400">
-    <h2 id="zaime">Дарон супериор 0.75Л</h2>
-    <p id="cena">1700 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="merlotS.png" width="400">
-    <h2 id="zaime">Мерлот супериор 0.75Л</h2>
-    <p id="cena">1700 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="S_S_Superior.png" width="400">
-    <h2 id="zaime">Сира - Шираз супериор 0.75Л</h2>
-    <p id="cena">1700 ден</p>
-    
-
-    
-</div>
-
-
-<div class="kocka">
-    
-    
-    
-    <img src="kleopatra.png" width="400">
-    <h2 id="zaime">Клеопатра 0.75Л</h2>
-    <p id="cena">1900 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="merlotB.png" width="400">
-    <h2 id="zaime">Мерлот барик 0.75Л</h2>
-    <p id="cena">1900 ден</p>
-    
-
-   
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="disan.png" width="400">
-    <h2 id="zaime">Дисан барик 0.75Л</h2>
-    <p id="cena">1900 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="imperator.png" width="400">
-    <h2 id="zaime">Император 0.75Л</h2>
-    <p id="cena">2800 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="agupka.png" width="400">
-    <h2 id="zaime">А’гупка 0.75Л</h2>
-    <p id="cena">6000 ден</p>
-    
-
-    
-</div>
-
-<div class="kocka">
-    
-    
-    
-    <img src="moj_pat.png" width="400">
-    <h2 id="zaime">Мој пат 0.75Л</h2>
-    <p id="cena">18000 ден</p>
-    
-
-    
-</div>
-
-
-<div class="kocka">
-    
-    
-    
-    <img src="era.png" width="400">
-    <h2 id="zaime">Ера 0.75Л</h2>
-    <p id="cena">30000 ден</p>
-    
-
-    
-</div>
-
-
-</div>
-
-<script src="script1.js" defer></script>
-</body>
+        <script src="script1.js" defer></script>
+    </body>
 </html>

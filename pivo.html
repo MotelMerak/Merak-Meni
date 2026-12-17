@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Пиво - Motel Merak</title>
+    <title data-i18n="beer_page_title">Пиво - Motel Merak</title>
 
     <link rel="stylesheet" href="styl1.css">
 </head>
@@ -38,20 +38,24 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
-        </div>
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
     </nav>
 
 
     <!-- PAGE TITLE -->
 
-    <h1>Пиво</h1>
+    <h1 data-i18n="beer_heading">Пиво</h1>
 
 
     <!-- BEER CONTAINER -->
@@ -63,9 +67,9 @@
 
             <img src="skopsko.jpg" alt="Скопско">
 
-            <h2 id="zaime">Скопско 0.5Л / 0.33Л</h2>
+            <h2 id="zaime" data-i18n="beer_skopsko">Скопско 0.5Л / 0.33Л</h2>
 
-            <p id="cena">100 ден</p>
+            <p id="cena" data-i18n="price_100">100 ден</p>
 
             
 
@@ -76,9 +80,9 @@
 
             <img src="smut.jpg" alt="Скопско смут">
 
-            <h2 id="zaime">Скопско смут 0.5Л / 0.33Л</h2>
+            <h2 id="zaime" data-i18n="beer_skopsko_smooth">Скопско смут 0.5Л / 0.33Л</h2>
 
-            <p id="cena">100 ден</p>
+            <p id="cena" data-i18n="price_100">100 ден</p>
 
             
 
@@ -89,9 +93,9 @@
 
             <img src="marko.png" alt="Крали Марко">
 
-            <h2 id="zaime">Крали марко 0.5Л</h2>
+            <h2 id="zaime" data-i18n="beer_krali_marko">Крали марко 0.5Л</h2>
 
-            <p id="cena">100 ден</p>
+            <p id="cena" data-i18n="price_100">100 ден</p>
 
             
 
@@ -102,9 +106,9 @@
 
             <img src="dab.jpg" alt="Златен даб">
 
-            <h2 id="zaime">Златен даб 0.5Л</h2>
+            <h2 id="zaime" data-i18n="beer_zlaten_dab">Златен даб 0.5Л</h2>
 
-            <p id="cena">100 ден</p>
+            <p id="cena" data-i18n="price_100">100 ден</p>
 
             
 
@@ -115,9 +119,9 @@
 
             <img src="jelen.png" alt="Јелен">
 
-            <h2 id="zaime">Јелен 0.33Л</h2>
+            <h2 id="zaime" data-i18n="beer_jelen">Јелен 0.33Л</h2>
 
-            <p id="cena">120 ден</p>
+            <p id="cena" data-i18n="price_120">120 ден</p>
 
             
 
@@ -128,9 +132,9 @@
 
             <img src="hajniken.jpg" alt="Хајникен">
 
-            <h2 id="zaime">Хајникен 0.4Л / 0.25Л</h2>
+            <h2 id="zaime" data-i18n="beer_heineken">Хајникен 0.4Л / 0.25Л</h2>
 
-            <p id="cena">150 ден</p>
+            <p id="cena" data-i18n="price_150">150 ден</p>
 
             
 
@@ -141,9 +145,9 @@
 
             <img src="tuborg.jpg" alt="Туборг">
 
-            <h2 id="zaime">Туборг 0.33Л</h2>
+            <h2 id="zaime" data-i18n="beer_tuborg">Туборг 0.33Л</h2>
 
-            <p id="cena">120 ден</p>
+            <p id="cena" data-i18n="price_120">120 ден</p>
 
             
 
@@ -154,9 +158,9 @@
 
             <img src="moreti.jpg" alt="Морети">
 
-            <h2 id="zaime">Морети 0.4Л</h2>
+            <h2 id="zaime" data-i18n="beer_moretti">Морети 0.4Л</h2>
 
-            <p id="cena">120 ден</p>
+            <p id="cena" data-i18n="price_120">120 ден</p>
 
             
 
@@ -166,9 +170,9 @@
 
             <img src="amstel.jpg" alt="Морети">
 
-            <h2 id="zaime">Амстел 0.4Л / 0.33Л</h2>
+            <h2 id="zaime" data-i18n="beer_amstel">Амстел 0.4Л / 0.33Л</h2>
 
-            <p id="cena">120 ден</p>
+            <p id="cena" data-i18n="price_120">120 ден</p>
 
             
 
@@ -179,9 +183,9 @@
 
             <img src="korona.jpg" alt="Корона">
 
-            <h2 id="zaime">Корона 0.35Л</h2>
-
-            <p id="cena">150 ден</p>
+            <h2 id="zaime" data-i18n="beer_corona">Корона 0.35Л</h2>
+ 
+            <p id="cena" data-i18n="price_150">150 ден</p>
 
             
 
@@ -192,9 +196,9 @@
 
             <img src="sol.png" alt="Сол">
 
-            <h2 id="zaime">Сол 0.33Л</h2>
+            <h2 id="zaime" data-i18n="beer_sol">Сол 0.33Л</h2>
 
-            <p id="cena">150 ден</p>
+            <p id="cena" data-i18n="price_150">150 ден</p>
 
             
 

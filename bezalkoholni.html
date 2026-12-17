@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Безалкохолни пијалоци - Motel Merak</title>
+    <title data-i18n="soft_drinks_page_title">Безалкохолни пијалоци - Motel Merak</title>
 
     <link rel="stylesheet" href="styl1.css">
 </head>
@@ -37,21 +37,25 @@
 
         </div>
 
-        <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+<div id="mode">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
-        </div>
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
     </nav>
 
 
     <!-- PAGE TITLE -->
 
-    <h1>Безалкохолни пијалоци</h1>
+    <h1 data-i18n="soft_drinks_heading">Безалкохолни пијалоци</h1>
 
 
     <!-- DRINKS -->
@@ -62,9 +66,9 @@
 
             <img src="voda.jpg" alt="Вода">
 
-            <h2 id="zaime">Вода 0.75Л / 0.25Л</h2>
+            <h2 id="zaime" data-i18n="water">Вода 0.75Л / 0.25Л</h2>
 
-            <p id="cena">100 ден</p>
+            <p id="cena" data-i18n="price_100">100 ден</p>
 
             
 
@@ -75,9 +79,9 @@
 
             <img src="gazirana.jpg" alt="Газирана вода">
 
-            <h2 id="zaime">Газирана вода 0.75Л / 0.25Л</h2>
+            <h2 id="zaime" data-i18n="sparkling_water">Газирана вода 0.75Л / 0.25Л</h2>
 
-            <p id="cena">100 ден</p>
+            <p id="cena" data-i18n="price_100">100 ден</p>
 
             
 
@@ -88,9 +92,9 @@
 
             <img src="kokakola.jpg" alt="Кока кола">
 
-            <h2 id="zaime">Кока кола 0.25Л</h2>
+            <h2 id="zaime" data-i18n="coca_cola">Кока кола 0.25Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -101,9 +105,9 @@
 
             <img src="kokakolazero.jpg" alt="Кока кола зеро">
 
-            <h2 id="zaime">Кока кола зеро 0.25Л</h2>
+            <h2 id="zaime" data-i18n="coca_cola_zero">Кока кола зеро 0.25Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -114,9 +118,9 @@
 
             <img src="sveps.jpg" alt="Швепс">
 
-            <h2 id="zaime">Швепс 0.25Л</h2>
+            <h2 id="zaime" data-i18n="schweppes">Швепс 0.25Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -127,9 +131,9 @@
 
             <img src="sprajt.jpg" alt="Спрајт">
 
-            <h2 id="zaime">Спрајт 0.25Л</h2>
+            <h2 id="zaime" data-i18n="sprite">Спрајт 0.25Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -140,9 +144,9 @@
 
             <img src="fanta.jpg" alt="Фанта">
 
-            <h2 id="zaime">Фанта 0.25Л</h2>
+            <h2 id="zaime" data-i18n="fanta">Фанта 0.25Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -153,9 +157,9 @@
 
             <img src="tonik.jpg" alt="Тоник">
 
-            <h2 id="zaime">Тоник 0.25Л</h2>
+            <h2 id="zaime" data-i18n="tonic">Тоник 0.25Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -166,9 +170,9 @@
 
             <img src="gusti.jpg" alt="Гус">
 
-            <h2 id="zaime">Густ 0.20Л</h2>
+            <h2 id="zaime" data-i18n="juice">Густ 0.20Л</h2>
 
-            <p id="cena">90 ден</p>
+            <p id="cena" data-i18n="price_90">90 ден</p>
 
             
 
@@ -179,9 +183,9 @@
 
             <img src="pepsi.jpg" alt="Пепси">
 
-            <h2 id="zaime">Пепси 0.25Л</h2>
+            <h2 id="zaime" data-i18n="pepsi">Пепси 0.25Л</h2>
 
-            <p id="cena">80 ден</p>
+            <p id="cena" data-i18n="price_80">80 ден</p>
 
             
 
@@ -192,9 +196,9 @@
 
             <img src="gazoza.jpg" alt="Газоза">
 
-            <h2 id="zaime">Газоза 0.25Л</h2>
+            <h2 id="zaime" data-i18n="gazoza">Газоза 0.25Л</h2>
 
-            <p id="cena">80 ден</p>
+            <p id="cena" data-i18n="price_80">80 ден</p>
 
             
 
@@ -208,44 +212,44 @@
             <ul>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="juice_peach">
                         Густ праска 0.25Л
-                        <span id="zacena">90 ден</span>
+                        <span id="zacena" data-i18n="price_90">90 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="juice_orange">
                         Густ портокал 0.25Л
-                        <span id="zacena">90 ден</span>
+                        <span id="zacena" data-i18n="price_90">90 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="juice_apple">
                         Густ јаболка 0.25Л
-                        <span id="zacena">90 ден</span>
+                        <span id="zacena" data-i18n="price_90">90 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="juice_blueberry">
                         Густ боровинка 0.25Л
-                        <span id="zacena">90 ден</span>
+                        <span id="zacena" data-i18n="price_90">90 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="juice_strawberry">
                         Густ јагода 0.25Л
-                        <span id="zacena">90 ден</span>
+                        <span id="zacena" data-i18n="price_90">90 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="iced_tea">
                         Леден чај 0.25Л
-                        <span id="zacena">90 ден</span>
+                        <span id="zacena" data-i18n="price_90">90 ден</span>
                     </span>
                 </li>
 

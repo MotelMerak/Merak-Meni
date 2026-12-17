@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Вино - Motel Merak</title>
+    <title data-i18n="wine_page_title">Вино - Motel Merak</title>
     <link rel="stylesheet" href="styl1.css">
     </head>
     <body>
@@ -32,23 +32,27 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
-        </div>
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
     </nav>
     
 
 <div id="container1">
-<h1></h1>
+<h1 data-i18n="wine_heading">Вино</h1>
 
     <div class="box1">
             <p id="p2">
-            <b> <a href="tikves.html">Тиквеш</a></b> </p>
+            <b> <a href="tikves.html" data-i18n="winery_tikves">Тиквеш</a></b> </p>
             <a href="tikves.html"> <img id="brend_za_vino" src="tikves.png"  width="890"></a> 
 
 
@@ -56,7 +60,7 @@
 
         <div class="box1">
             <p id="p2">
-            <b> <a href="bovin.html">Бовин</a></b> </p>
+            <b> <a href="bovin.html" data-i18n="winery_bovin">Бовин</a></b> </p>
             <a href="bovin.html"> <img id="brend_za_vino" src="bovin.jpg"  width="890"></a> 
 
 
@@ -64,7 +68,7 @@
 
         <div class="box1">
             <p id="p2">
-            <b> <a href="dalvina.html">Далвина</a></b> </p>
+            <b> <a href="dalvina.html" data-i18n="winery_dalvina">Далвина</a></b> </p>
             <a href="dalvina.html"> <img id="brend_za_vino" src="dalvina.jpg"  width="890"></a> 
 
 

@@ -32,73 +32,79 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-            </button>
-        </div>
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
+
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
     </nav>
 
-    <h1>Топли пијалоци</h1>
+    <h1 data-i18n="hot_drinks_heading">Топли пијалоци</h1>
 
     <div id="container1">
 
         <div class="container2">
             <ul>
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="tea">
                         Чај
-                        <span id="zacena">30 ден</span>
+                        <span id="zacena" data-i18n="price_30">30 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="espresso">
                         Еспресо
-                        <span id="zacena">40 ден</span>
+                        <span id="zacena" data-i18n="price_40">40 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="macchiato">
                         Макијато
-                        <span id="zacena">40 ден</span>
+                        <span id="zacena" data-i18n="price_40">40 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="nescafe">
                         Нес кафе
-                        <span id="zacena">70 ден</span>
+                        <span id="zacena" data-i18n="price_70">70 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="coffee_3in1">
                         Кафе 3 во 1
-                        <span id="zacena">40 ден</span>
+                        <span id="zacena" data-i18n="price_40">40 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="coffee_2in1">
                         Кафе 2 во 1
-                        <span id="zacena">40 ден</span>
+                        <span id="zacena" data-i18n="price_40">40 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="turkish_coffee">
                         Турско кафе
-                        <span id="zacena">30 ден</span>
+                        <span id="zacena" data-i18n="price_30">30 ден</span>
                     </span>
                 </li>
 
                 <li>
-                    <span class="item-name">
+                    <span class="item-name" data-i18n="cappuccino">
                         Капучино
-                        <span id="zacena">50 ден</span>
+                        <span id="zacena" data-i18n="price_50">50 ден</span>
                     </span>
                 </li>
             </ul>

@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Meni - Motel Merak</title>
+    <title data-i18n="food_page_title">Meni - Motel Merak</title>
 
     <link rel="stylesheet" href="styl.css">
 </head>
@@ -38,20 +38,24 @@
         </div>
 
         <div id="mode">
-            <button id="themeToggle" class="theme-toggle">
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon">☀️</span>
+        <span id="themeText">Light Mode</span>
+    </button>
 
-                <span id="themeIcon">☀️</span>
-                <span id="themeText">Light Mode</span>
-
-            </button>
-        </div>
+    <select id="languageSelect" onchange="setLanguage(this.value)">
+    <option value="mk">Македонски</option>
+    <option value="en">English</option>
+    <option value="sq">Shqip</option>
+</select>
+</div>
 
     </nav>
 
 
     <!-- PAGE TITLE -->
 
-    <h1><span>Храна</span></h1>
+    <h1><span data-i18n="food_heading">Храна</span></h1>
 
 
     <!-- MENU CATEGORIES -->
@@ -61,7 +65,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="salati.html">Салати</a></b>
+                <b><a href="salati.html" data-i18n="salads">Салати</a></b>
             </p>
             <a href="salati.html">
                 <img src="glavna salata5.png" alt="Салати">
@@ -71,7 +75,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="skara.html">Скара</a></b>
+                <b><a href="skara.html" data-i18n="grill">Скара</a></b>
             </p>
             <a href="skara.html">
                 <img src="glavna skara.png" alt="Скара">
@@ -81,7 +85,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="jadenje po poracka.html">Јадења по порачка</a></b>
+                <b><a href="jadenje po poracka.html"  data-i18n="made_to_order">Јадења по порачка</a></b>
             </p>
             <a href="jadenje po poracka.html">
                 <img src="glavno jadenje.png" alt="Јадења по порачка">
@@ -91,7 +95,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="riba.html">Риба</a></b>
+                <b><a href="riba.html"  data-i18n="fish">Риба</a></b>
             </p>
             <a href="riba.html">
                 <img src="glavna riba.png" alt="Риба">
@@ -101,7 +105,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="toplo.html">Топло пред јадење</a></b>
+                <b><a href="toplo.html"  data-i18n="warm_appetizers">Топло пред јадење</a></b>
             </p>
             <a href="toplo.html">
                 <img src="glavna toplo.png" alt="Топло пред јадење">
@@ -111,7 +115,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="Ladno.html">Ладно пред јадење</a></b>
+                <b><a href="Ladno.html" data-i18n="cold_appetizers">Ладно пред јадење</a></b>
             </p>
             <a href="Ladno.html">
                 <img src="glavno ladno.png" alt="Ладно пред јадење">
@@ -121,7 +125,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="dodatoci.html">Додатоци</a></b>
+                <b><a href="dodatoci.html"  data-i18n="sides">Додатоци</a></b>
             </p>
             <a href="dodatoci.html">
                 <img src="glavno dodatoci.png" alt="Додатоци">
@@ -131,7 +135,7 @@
 
         <div class="box1">
             <p class="menu-title">
-                <b><a href="desetri.html">Десерти</a></b>
+                <b><a href="desetri.html" data-i18n="desserts">Десерти</a></b>
             </p>
             <a href="desetri.html">
                 <img src="glavno desert.png" alt="Десерти">
