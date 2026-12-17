@@ -241,6 +241,7 @@ h1 span {
     border-radius: 15px;
     text-shadow: 5px 5px 5px black;
     box-shadow: 0 0 12px rgba(113,127,145,0.3);
+    border-color: #020202;
 }
 
 
@@ -384,12 +385,55 @@ a:hover {
 
 }
 
+#mode {
+    display: flex;
+    align-items: center;
+}
+
+#languageSelect {
+    background-color: transparent;
+    color: inherit;
+    border: 1.5px solid currentColor;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+#languageSelect:hover,
+#languageSelect:focus {
+    border-color: #c89b3c;
+}
+
+/* Ensures dropdown options stay readable when opened */
+#languageSelect option {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
 
 /* ============================= */
 /* MOBILE PHONES */
 /* ============================= */
 
 @media (max-width: 700px) {
+
+    #languageSelect {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+
+
+     #mode {
+        gap: 5px;
+    }
+
+    #mode button {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
 
     .navbar {
 
@@ -463,6 +507,18 @@ a:hover {
 /* ============================= */
 
 @media (max-width: 380px) {
+
+     #mode {
+        gap: 3px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    #mode button {
+        padding: 3px 7px;
+        font-size: 10px;
+        border-width: 1px;
+    }
 
     .logo img {
         width: 45px;

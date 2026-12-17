@@ -418,11 +418,54 @@ img{
     font-size: 15px;
 }
 
+#mode {
+    display: flex;
+    align-items: center;
+}
 
+#languageSelect {
+    background-color: transparent;
+    color: inherit;
+    border: 1.5px solid currentColor;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.25s ease;
+    color: white;
+}
+
+#languageSelect:hover,
+#languageSelect:focus {
+    border-color: #c89b3c;
+}
+
+/* Ensures dropdown options stay readable when opened */
+#languageSelect option {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
 
 
 /* PHONE VIEW */
 @media (max-width: 700px) {
+
+     #languageSelect {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
+
+
+     #mode {
+        gap: 5px;
+    }
+
+    #mode button {
+        padding: 4px 10px;
+        font-size: 12px;
+    }
 
     .navbar {
         min-height: 70px;
