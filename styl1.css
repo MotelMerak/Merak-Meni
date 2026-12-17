@@ -280,10 +280,35 @@ h1 {
     flex-direction: row;
     justify-content: center;
 
-    gap: 30px;
-    padding: 20px;
+    gap: 0px;
+    padding: 0px;
 }
-
+.box0{
+    width: 160px;
+    min-height: auto;
+    margin-top: 30%;
+    margin-right: 24%;
+    
+    
+}
+.box2{
+    width: 160px;
+    min-height: auto;
+    margin-top: 10%;
+    margin-left: 9%;
+    
+    
+}
+.box3{
+    width: 160px;
+    min-height: auto;
+    margin-top: 15%;
+    margin-bottom: 100%;
+    
+    
+    
+    
+}
 
 /* ============================= */
 /* DRINK BOXES */
@@ -431,6 +456,7 @@ ul {
     text-align: left;
 }
 
+
 li {
 
     padding-left: 30px;
@@ -545,6 +571,7 @@ a:hover {
     color: #c4b5fd;
 }
 
+
 #mode {
     display: flex;
     align-items: center;
@@ -600,6 +627,25 @@ a:hover {
 
 @media (max-width: 1000px) {
 
+    h1 {
+
+    color: var(--text);
+
+    font-size: 350%;
+    text-align: center;
+
+    margin-top: 40px;
+    margin-bottom: 30px;
+
+    letter-spacing: 3px;
+
+    text-shadow: 5px 5px 5px black;
+}
+
+    #p2{
+    text-align: center;
+}
+
     .navbar {
         padding: 8px 20px;
     }
@@ -622,6 +668,22 @@ a:hover {
 
 @media (max-width: 700px) {
 
+
+    h2 {
+
+    color: var(--text);
+
+    font-size: 110%;
+    text-align: center;
+
+    margin-top: 40px;
+    margin-bottom: 30px;
+
+    letter-spacing: 3px;
+
+    text-shadow: 5px 5px 5px black;
+}
+    
     /* NAVBAR */
      #languageSelect {
         padding: 4px 10px;
